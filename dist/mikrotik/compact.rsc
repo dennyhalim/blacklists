@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, etcompromised, alienvault, threatviewc2, censys
-# Entries: 8105
+# Entries: 8104
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-compact" and comment="bl.dennyhalim.com"]
@@ -1161,7 +1161,7 @@ add list="dhbl-compact" address="45.81.39.207" timeout=3d comment="bl.dennyhalim
 add list="dhbl-compact" address="45.81.154.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.83.28.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.83.31.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="45.86.202.236" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-compact" address="45.86.202.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.88.186.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.91.227.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.92.1.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -4118,7 +4118,6 @@ add list="dhbl-compact" address="141.148.190.9" timeout=3d comment="bl.dennyhali
 add list="dhbl-compact" address="141.178.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="141.206.128.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="141.226.25.165" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="141.229.110.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="141.229.112.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="141.229.128.0/17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="142.44.211.35" timeout=3d comment="bl.dennyhalim.com"

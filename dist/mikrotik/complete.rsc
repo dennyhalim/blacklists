@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, level2, etcompromised, alienvault, threatviewc2, censys, tif, graphicline
-# Entries: 44623
+# Entries: 44622
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-complete" and comment="bl.dennyhalim.com"]
@@ -7936,7 +7936,7 @@ add list="dhbl-complete" address="45.83.116.72" timeout=3d comment="bl.dennyhali
 add list="dhbl-complete" address="45.83.136.1" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="45.86.62.54" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="45.86.200.138" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-complete" address="45.86.202.236" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="45.86.202.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="45.86.203.98" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="45.87.213.218" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="45.87.249.13" timeout=3d comment="bl.dennyhalim.com"
@@ -28163,7 +28163,6 @@ add list="dhbl-complete" address="141.206.128.0/20" timeout=3d comment="bl.denny
 add list="dhbl-complete" address="141.223.5.21" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="141.224.130.229" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="141.226.25.165" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-complete" address="141.229.110.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="141.229.112.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="141.229.128.0/17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="141.255.160.226" timeout=3d comment="bl.dennyhalim.com"
