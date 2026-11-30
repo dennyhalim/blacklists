@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo
-# Entries: 6090
+# Entries: 6089
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-base3" and comment="bl.dennyhalim.com"]
@@ -1167,7 +1167,6 @@ add list="dhbl-base3" address="79.167.210.169" timeout=3d comment="bl.dennyhalim
 add list="dhbl-base3" address="80.38.118.17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="80.77.124.109" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="80.94.92.0/22" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="80.94.250.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="80.97.47.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="80.208.192.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="80.241.220.98" timeout=3d comment="bl.dennyhalim.com"
@@ -2688,6 +2687,7 @@ add list="dhbl-base3" address="144.79.115.0/24" timeout=3d comment="bl.dennyhali
 add list="dhbl-base3" address="144.79.190.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="144.86.173.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="144.123.77.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-base3" address="144.124.192.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="144.124.199.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="144.215.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="145.223.130.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -6079,7 +6079,6 @@ add list="dhbl-base3" address="217.113.196.0/24" timeout=3d comment="bl.dennyhal
 add list="dhbl-base3" address="217.121.6.189" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="217.142.185.108" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="217.147.172.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="217.196.163.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="218.99.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="220.152.116.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="220.156.176.0/21" timeout=3d comment="bl.dennyhalim.com"
