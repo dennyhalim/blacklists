@@ -273,6 +273,19 @@
     "suggested_regex": "(^|\\.)[^.]*links[^.]*\\."
   },
   {
+    "pattern": "web",
+    "domains": 254,
+    "tranco_protected_matches": 55,
+    "examples": [
+      "a8.web-hikari.net",
+      "a8clk.web-camp.io",
+      "a8cv.web-planners.net",
+      "absys.web.de",
+      "adebis.thd-web.jp"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*web[^.]*\\."
+  },
+  {
     "pattern": "target",
     "domains": 254,
     "tranco_protected_matches": 125,
@@ -286,21 +299,8 @@
     "suggested_regex": "(^|\\.)[^.]*target[^.]*\\."
   },
   {
-    "pattern": "web",
-    "domains": 253,
-    "tranco_protected_matches": 55,
-    "examples": [
-      "a8.web-hikari.net",
-      "a8clk.web-camp.io",
-      "a8cv.web-planners.net",
-      "absys.web.de",
-      "adebis.thd-web.jp"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*web[^.]*\\."
-  },
-  {
     "pattern": "api",
-    "domains": 230,
+    "domains": 231,
     "tranco_protected_matches": 155,
     "examples": [
       "a-api.skz.dev",
@@ -404,7 +404,7 @@
   },
   {
     "pattern": "events",
-    "domains": 169,
+    "domains": 170,
     "tranco_protected_matches": 92,
     "examples": [
       "acds-events.adobe.io",
@@ -650,6 +650,19 @@
     "suggested_regex": "(^|\\.)[^.]*mdws[^.]*\\."
   },
   {
+    "pattern": "pixel",
+    "domains": 109,
+    "tranco_protected_matches": 43,
+    "examples": [
+      "0pixel.php",
+      "1pixel.php",
+      "aftership-pixel.com",
+      "cdn-channels-pixel.ex.co",
+      "cookiesync-pixel.js"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pixel[^.]*\\."
+  },
+  {
     "pattern": "plausible",
     "domains": 109,
     "tranco_protected_matches": 6,
@@ -661,19 +674,6 @@
       "plausible-stats.tangodelta.media"
     ],
     "suggested_regex": "(^|\\.)[^.]*plausible[^.]*\\."
-  },
-  {
-    "pattern": "pixel",
-    "domains": 108,
-    "tranco_protected_matches": 43,
-    "examples": [
-      "0pixel.php",
-      "1pixel.php",
-      "aftership-pixel.com",
-      "cdn-channels-pixel.ex.co",
-      "cookiesync-pixel.js"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*pixel[^.]*\\."
   },
   {
     "pattern": "online",
@@ -1040,6 +1040,19 @@
     "suggested_regex": "(^|\\.)[^.]*sony[^.]*\\."
   },
   {
+    "pattern": "tag",
+    "domains": 69,
+    "tranco_protected_matches": 26,
+    "examples": [
+      "360tag.net",
+      "a8tag.emprorm.com",
+      "a8tag.suplinx.com",
+      "aim-tag.hcn.health",
+      "angular-tag.js"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*tag[^.]*\\."
+  },
+  {
     "pattern": "openapp",
     "domains": 69,
     "tranco_protected_matches": 0,
@@ -1051,19 +1064,6 @@
       "alibabapizza.openapp.link"
     ],
     "suggested_regex": "(^|\\.)[^.]*openapp[^.]*\\."
-  },
-  {
-    "pattern": "tag",
-    "domains": 68,
-    "tranco_protected_matches": 26,
-    "examples": [
-      "360tag.net",
-      "a8tag.emprorm.com",
-      "a8tag.suplinx.com",
-      "aim-tag.hcn.health",
-      "angular-tag.js"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*tag[^.]*\\."
   },
   {
     "pattern": "staging",
