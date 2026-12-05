@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo
-# Entries: 6120
+# Entries: 6118
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-base3" and comment="bl.dennyhalim.com"]
@@ -278,8 +278,7 @@ add list="dhbl-base3" address="27.133.154.218" timeout=3d comment="bl.dennyhalim
 add list="dhbl-base3" address="27.146.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="27.147.184.218" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="31.14.254.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="31.25.61.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="31.25.62.0/23" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-base3" address="31.25.63.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="31.40.204.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="31.43.185.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="31.56.19.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -2684,8 +2683,7 @@ add list="dhbl-base3" address="141.148.190.9" timeout=3d comment="bl.dennyhalim.
 add list="dhbl-base3" address="141.178.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="141.206.128.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="141.226.25.165" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="141.229.154.0/23" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="141.229.156.0/22" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-base3" address="141.229.158.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="141.229.160.0/19" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="141.229.192.0/18" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="142.102.0.0/16" timeout=3d comment="bl.dennyhalim.com"
