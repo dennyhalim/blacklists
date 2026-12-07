@@ -1,5 +1,5 @@
 # Generated from: etcompromised, alienvault, threatviewc2, censys, feodo
-# Entries: 2118
+# Entries: 2121
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-baseip" and comment="bl.dennyhalim.com"]
@@ -382,6 +382,7 @@ add list="dhbl-baseip" address="37.221.79.38" timeout=3d comment="bl.dennyhalim.
 add list="dhbl-baseip" address="37.252.9.42" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="38.38.250.99" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="38.49.57.15" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-baseip" address="38.76.190.87" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="38.76.190.209" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="38.76.197.20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="38.92.9.156" timeout=3d comment="bl.dennyhalim.com"
@@ -420,6 +421,7 @@ add list="dhbl-baseip" address="42.192.49.72" timeout=3d comment="bl.dennyhalim.
 add list="dhbl-baseip" address="42.194.227.91" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="42.228.193.67" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="42.231.171.245" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-baseip" address="43.106.94.1" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="43.129.7.189" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="43.132.124.75" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="43.132.222.36" timeout=3d comment="bl.dennyhalim.com"
@@ -1942,6 +1944,7 @@ add list="dhbl-baseip" address="190.128.171.14" timeout=3d comment="bl.dennyhali
 add list="dhbl-baseip" address="190.180.154.227" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="190.214.55.52" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="191.37.168.3" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-baseip" address="191.101.131.93" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="191.180.161.164" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="192.3.76.67" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="192.3.194.202" timeout=3d comment="bl.dennyhalim.com"
