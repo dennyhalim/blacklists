@@ -40,8 +40,8 @@
   },
   {
     "pattern": "metrics",
-    "domains": 1431,
-    "tranco_protected_matches": 731,
+    "domains": 1433,
+    "tranco_protected_matches": 733,
     "examples": [
       "aa-metrics.aircard.jp",
       "aa-metrics.airpayment.jp",
@@ -274,8 +274,8 @@
   },
   {
     "pattern": "web",
-    "domains": 254,
-    "tranco_protected_matches": 54,
+    "domains": 255,
+    "tranco_protected_matches": 55,
     "examples": [
       "a8.web-hikari.net",
       "a8clk.web-camp.io",
@@ -300,8 +300,8 @@
   },
   {
     "pattern": "api",
-    "domains": 232,
-    "tranco_protected_matches": 156,
+    "domains": 233,
+    "tranco_protected_matches": 157,
     "examples": [
       "a-api.skz.dev",
       "a1.api.bbc.co.uk",
@@ -1079,6 +1079,19 @@
     "suggested_regex": "(^|\\.)[^.]*staging[^.]*\\."
   },
   {
+    "pattern": "global",
+    "domains": 67,
+    "tranco_protected_matches": 31,
+    "examples": [
+      "a8.global-mobility-service.com",
+      "a8clk.global-crown.com",
+      "a8cv.global-dive.jp",
+      "a8cv.global-link-seminar.com",
+      "analytics.global.sky.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*global[^.]*\\."
+  },
+  {
     "pattern": "smetric",
     "domains": 67,
     "tranco_protected_matches": 25,
@@ -1090,19 +1103,6 @@
       "smetric.baylorhealth.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*smetric[^.]*\\."
-  },
-  {
-    "pattern": "global",
-    "domains": 66,
-    "tranco_protected_matches": 30,
-    "examples": [
-      "a8.global-mobility-service.com",
-      "a8clk.global-crown.com",
-      "a8cv.global-dive.jp",
-      "a8cv.global-link-seminar.com",
-      "analytics.global.sky.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*global[^.]*\\."
   },
   {
     "pattern": "join",

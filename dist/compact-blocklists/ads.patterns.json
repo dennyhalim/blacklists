@@ -27,8 +27,8 @@
   },
   {
     "pattern": "analytics",
-    "domains": 9902,
-    "tranco_protected_matches": 2485,
+    "domains": 9908,
+    "tranco_protected_matches": 2484,
     "examples": [
       "12analytics.com",
       "185x1qz1-analytics.convkit.com",
@@ -66,7 +66,7 @@
   },
   {
     "pattern": "matomo",
-    "domains": 5379,
+    "domains": 5381,
     "tranco_protected_matches": 557,
     "examples": [
       "2f3b233e-matomo-1.ext.kdv.services",
@@ -79,8 +79,8 @@
   },
   {
     "pattern": "ads",
-    "domains": 3832,
-    "tranco_protected_matches": 1344,
+    "domains": 3839,
+    "tranco_protected_matches": 1348,
     "examples": [
       "1-1ads.com",
       "123ads.nl",
@@ -92,7 +92,7 @@
   },
   {
     "pattern": "sgtm",
-    "domains": 3641,
+    "domains": 3637,
     "tranco_protected_matches": 622,
     "examples": [
       "ampura-sgtm-7362999571.europe-west1.run.app",
@@ -105,7 +105,7 @@
   },
   {
     "pattern": "sst",
-    "domains": 3284,
+    "domains": 3287,
     "tranco_protected_matches": 409,
     "examples": [
       "collector.sst.feny24.hu",
@@ -118,8 +118,8 @@
   },
   {
     "pattern": "stats",
-    "domains": 3101,
-    "tranco_protected_matches": 691,
+    "domains": 3089,
+    "tranco_protected_matches": 693,
     "examples": [
       "0stats.com",
       "4stats.de",
@@ -131,21 +131,21 @@
   },
   {
     "pattern": "tracking",
-    "domains": 2465,
-    "tranco_protected_matches": 827,
+    "domains": 2466,
+    "tranco_protected_matches": 829,
     "examples": [
       "129-tracking01.mail2many.de",
+      "147-tracking01.mail2many.de",
       "360tracking.fr",
       "77tracking.com",
-      "a4b-tracking.com",
-      "aardvark.tracking.ovh"
+      "a4b-tracking.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*tracking[^.]*\\."
   },
   {
     "pattern": "gtm",
-    "domains": 2366,
-    "tranco_protected_matches": 472,
+    "domains": 2355,
+    "tranco_protected_matches": 470,
     "examples": [
       "ad-exchange.gtm.toastoven.net",
       "adx-exchange.gtm.toastoven.net",
@@ -156,22 +156,9 @@
     "suggested_regex": "(^|\\.)[^.]*gtm[^.]*\\."
   },
   {
-    "pattern": "app",
-    "domains": 2291,
-    "tranco_protected_matches": 556,
-    "examples": [
-      "001app.com",
-      "1-800-chat-app.com",
-      "105app.com",
-      "1winfr-app.fr",
-      "1wins-app-india-online.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*app[^.]*\\."
-  },
-  {
     "pattern": "sentry",
-    "domains": 2289,
-    "tranco_protected_matches": 786,
+    "domains": 2295,
+    "tranco_protected_matches": 789,
     "examples": [
       "aai-id-sentry.advai.net",
       "aczloyalty-sentry-prod.delhaize.eu",
@@ -182,22 +169,35 @@
     "suggested_regex": "(^|\\.)[^.]*sentry[^.]*\\."
   },
   {
-    "pattern": "metrics",
-    "domains": 2251,
-    "tranco_protected_matches": 850,
+    "pattern": "app",
+    "domains": 2265,
+    "tranco_protected_matches": 554,
     "examples": [
-      "0-0-documents-metrics.supertms.com",
+      "001app.com",
+      "1-800-chat-app.com",
+      "105app.com",
+      "1winfr-app.fr",
+      "1wins-app-india-online.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*app[^.]*\\."
+  },
+  {
+    "pattern": "metrics",
+    "domains": 2255,
+    "tranco_protected_matches": 846,
+    "examples": [
       "0-ejemplo-metrics.supertms.com",
       "0001-metrics1-data-hicloud-com.geac.dbankedge.cn",
       "0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn",
-      "0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn"
+      "0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn",
+      "24metrics.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*metrics[^.]*\\."
   },
   {
     "pattern": "api",
-    "domains": 2103,
-    "tranco_protected_matches": 1243,
+    "domains": 2100,
+    "tranco_protected_matches": 1241,
     "examples": [
       "101api.info",
       "227api.com",
@@ -209,8 +209,8 @@
   },
   {
     "pattern": "log",
-    "domains": 1841,
-    "tranco_protected_matches": 1092,
+    "domains": 1825,
+    "tranco_protected_matches": 1084,
     "examples": [
       "1120-log.cloud.v-key.com",
       "1log-wellsfargo.serveftp.com",
@@ -222,8 +222,8 @@
   },
   {
     "pattern": "track",
-    "domains": 1670,
-    "tranco_protected_matches": 480,
+    "domains": 1664,
+    "tranco_protected_matches": 478,
     "examples": [
       "2track.info",
       "ab-track.co.il",
@@ -235,7 +235,7 @@
   },
   {
     "pattern": "tagging",
-    "domains": 1587,
+    "domains": 1583,
     "tranco_protected_matches": 91,
     "examples": [
       "affordable-golf-server-side-tagging-33kklrjq7a-nw.a.run.app",
@@ -248,7 +248,7 @@
   },
   {
     "pattern": "server",
-    "domains": 1583,
+    "domains": 1580,
     "tranco_protected_matches": 128,
     "examples": [
       "10.rallyad-server.net",
@@ -261,8 +261,8 @@
   },
   {
     "pattern": "data",
-    "domains": 1549,
-    "tranco_protected_matches": 465,
+    "domains": 1546,
+    "tranco_protected_matches": 464,
     "examples": [
       "0001-metrics1-data-hicloud-com.geac.dbankedge.cn",
       "000283-data-injection.s3.cn-north-1.amazonaws.com.cn",
@@ -274,7 +274,7 @@
   },
   {
     "pattern": "casino",
-    "domains": 1447,
+    "domains": 1454,
     "tranco_protected_matches": 9,
     "examples": [
       "000333casino.com",
@@ -287,8 +287,8 @@
   },
   {
     "pattern": "prod",
-    "domains": 1345,
-    "tranco_protected_matches": 671,
+    "domains": 1349,
+    "tranco_protected_matches": 672,
     "examples": [
       "526088041474-prod-fingerprint-assets.s3.us-west-2.amazonaws.com",
       "aaae-events.prod.favish.com",
@@ -300,8 +300,8 @@
   },
   {
     "pattern": "pub",
-    "domains": 1295,
-    "tranco_protected_matches": 67,
+    "domains": 1291,
+    "tranco_protected_matches": 68,
     "examples": [
       "101pub.org",
       "5pub.com",
@@ -313,8 +313,8 @@
   },
   {
     "pattern": "weebly",
-    "domains": 1198,
-    "tranco_protected_matches": 1198,
+    "domains": 1179,
+    "tranco_protected_matches": 1179,
     "examples": [
       "0002985647.weebly.com",
       "008963466.weebly.com",
@@ -339,20 +339,20 @@
   },
   {
     "pattern": "telemetry",
-    "domains": 1009,
-    "tranco_protected_matches": 606,
+    "domains": 1015,
+    "tranco_protected_matches": 609,
     "examples": [
-      "72756d.telemetry.dracoon.eu",
       "781081410579-uspro-s3-telemetry-overflow.s3.us-east-1.amazonaws.com",
       "7eleven-telemetry-customer-api.trueid.net",
       "abc-prod-telemetry.aws.seabc.go.com",
-      "ac3-telemetry.arslanomer154.workers.dev"
+      "ac3-telemetry.arslanomer154.workers.dev",
+      "agent-telemetry.charter-prod.hosted.cujo.io"
     ],
     "suggested_regex": "(^|\\.)[^.]*telemetry[^.]*\\."
   },
   {
     "pattern": "google",
-    "domains": 986,
+    "domains": 990,
     "tranco_protected_matches": 800,
     "examples": [
       "15google.com",
@@ -365,8 +365,8 @@
   },
   {
     "pattern": "events",
-    "domains": 962,
-    "tranco_protected_matches": 515,
+    "domains": 958,
+    "tranco_protected_matches": 512,
     "examples": [
       "1840events.com",
       "aaae-events.prod.favish.com",
@@ -378,8 +378,8 @@
   },
   {
     "pattern": "trk",
-    "domains": 942,
-    "tranco_protected_matches": 247,
+    "domains": 928,
+    "tranco_protected_matches": 241,
     "examples": [
       "1b0tc.trk.elasticemail.com",
       "1h607.trk.elasticemail.com",
@@ -404,7 +404,7 @@
   },
   {
     "pattern": "tracker",
-    "domains": 884,
+    "domains": 882,
     "tranco_protected_matches": 310,
     "examples": [
       "123-tracker.com",
@@ -418,7 +418,7 @@
   {
     "pattern": "collector",
     "domains": 874,
-    "tranco_protected_matches": 529,
+    "tranco_protected_matches": 530,
     "examples": [
       "489a19fa-d831-4954-858d-46436d5cdb20.register.collector.scopely.io",
       "4af7c20b-7646-4fb7-b64f-ae0a8c51c1f1.register.collector.scopely.io",
@@ -430,8 +430,8 @@
   },
   {
     "pattern": "plausible",
-    "domains": 836,
-    "tranco_protected_matches": 76,
+    "domains": 837,
+    "tranco_protected_matches": 75,
     "examples": [
       "apmaq-plausible.7nwmd1.easypanel.host",
       "application-plausible-f9470a-77-37-67-93.traefik.me",
@@ -455,22 +455,9 @@
     "suggested_regex": "(^|\\.)[^.]*umami[^.]*\\."
   },
   {
-    "pattern": "omtrdc",
-    "domains": 820,
-    "tranco_protected_matches": 819,
-    "examples": [
-      "53.com.ssl.d2.sc.omtrdc.net",
-      "7eleven.sc.omtrdc.net",
-      "abancacorporacionbancaria.sc.omtrdc.net",
-      "abbluecross.sc.omtrdc.net",
-      "abbott.sc.omtrdc.net"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*omtrdc[^.]*\\."
-  },
-  {
     "pattern": "piwik",
-    "domains": 820,
-    "tranco_protected_matches": 177,
+    "domains": 824,
+    "tranco_protected_matches": 180,
     "examples": [
       "cbooks-piwik.de",
       "kt-piwik.ijs.si",
@@ -481,22 +468,35 @@
     "suggested_regex": "(^|\\.)[^.]*piwik[^.]*\\."
   },
   {
+    "pattern": "omtrdc",
+    "domains": 818,
+    "tranco_protected_matches": 817,
+    "examples": [
+      "53.com.ssl.d2.sc.omtrdc.net",
+      "7eleven.sc.omtrdc.net",
+      "abancacorporacionbancaria.sc.omtrdc.net",
+      "abbluecross.sc.omtrdc.net",
+      "abbott.sc.omtrdc.net"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*omtrdc[^.]*\\."
+  },
+  {
     "pattern": "info",
-    "domains": 816,
+    "domains": 814,
     "tranco_protected_matches": 266,
     "examples": [
       "0180info.de",
       "0ii-meta-confirm-info.start.page",
+      "0todm-info291.shop",
       "0todm-info524.my.id",
-      "4info.com",
-      "actualite-info-france.com"
+      "4info.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*info[^.]*\\."
   },
   {
     "pattern": "online",
-    "domains": 795,
-    "tranco_protected_matches": 106,
+    "domains": 798,
+    "tranco_protected_matches": 107,
     "examples": [
       "1984-online.com",
       "1wins-app-india-online.com",
@@ -508,8 +508,8 @@
   },
   {
     "pattern": "aws",
-    "domains": 707,
-    "tranco_protected_matches": 651,
+    "domains": 708,
+    "tranco_protected_matches": 652,
     "examples": [
       "abc-prod-telemetry.aws.seabc.go.com",
       "ad-delivery-service.marketing-web-development.cb-aws-prd.eu",
@@ -521,8 +521,8 @@
   },
   {
     "pattern": "web",
-    "domains": 703,
-    "tranco_protected_matches": 221,
+    "domains": 697,
+    "tranco_protected_matches": 219,
     "examples": [
       "0-web.com",
       "00000web.info",
@@ -534,7 +534,7 @@
   },
   {
     "pattern": "stat",
-    "domains": 674,
+    "domains": 664,
     "tranco_protected_matches": 252,
     "examples": [
       "123stat.com",
@@ -547,7 +547,7 @@
   },
   {
     "pattern": "prd",
-    "domains": 639,
+    "domains": 642,
     "tranco_protected_matches": 547,
     "examples": [
       "297616773877-prd-unifi-cloud-access-webrtc-logs.s3.us-west-2.amazonaws.com",
@@ -560,7 +560,7 @@
   },
   {
     "pattern": "rtb",
-    "domains": 623,
+    "domains": 624,
     "tranco_protected_matches": 196,
     "examples": [
       "1rtb.cn",
@@ -573,8 +573,8 @@
   },
   {
     "pattern": "collect",
-    "domains": 610,
-    "tranco_protected_matches": 235,
+    "domains": 606,
+    "tranco_protected_matches": 234,
     "examples": [
       "100016075.collect.igodigital.com",
       "10870841.collect.igodigital.com",
@@ -583,19 +583,6 @@
       "ad-collect.hzyoka.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*collect[^.]*\\."
-  },
-  {
-    "pattern": "france",
-    "domains": 604,
-    "tranco_protected_matches": 10,
-    "examples": [
-      "1win-acces-direct-france.fr",
-      "1win-france.fr",
-      "1wincassino-france.fr",
-      "1wincassinos-france.fr",
-      "1wins-france.fr"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*france[^.]*\\."
   },
   {
     "pattern": "tiktokv",
@@ -611,8 +598,21 @@
     "suggested_regex": "(^|\\.)[^.]*tiktokv[^.]*\\."
   },
   {
+    "pattern": "france",
+    "domains": 602,
+    "tranco_protected_matches": 10,
+    "examples": [
+      "1win-acces-direct-france.fr",
+      "1win-france.fr",
+      "1wincassino-france.fr",
+      "1wincassinos-france.fr",
+      "1wins-france.fr"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*france[^.]*\\."
+  },
+  {
     "pattern": "images",
-    "domains": 550,
+    "domains": 549,
     "tranco_protected_matches": 206,
     "examples": [
       "a39.ac-images.myspacecdn.com",
@@ -625,7 +625,7 @@
   },
   {
     "pattern": "shop",
-    "domains": 547,
+    "domains": 541,
     "tranco_protected_matches": 32,
     "examples": [
       "001shop.cz",
@@ -650,19 +650,6 @@
     "suggested_regex": "(^|\\.)[^.]*normal[^.]*\\."
   },
   {
-    "pattern": "pro",
-    "domains": 522,
-    "tranco_protected_matches": 45,
-    "examples": [
-      "00pro.com",
-      "12138pro.com",
-      "1k-dailyprofit-pro.com",
-      "acclog001.shop-pro.jp",
-      "acclog002.shop-pro.jp"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*pro[^.]*\\."
-  },
-  {
     "pattern": "oatm",
     "domains": 521,
     "tranco_protected_matches": 5,
@@ -676,8 +663,21 @@
     "suggested_regex": "(^|\\.)[^.]*oatm[^.]*\\."
   },
   {
+    "pattern": "pro",
+    "domains": 511,
+    "tranco_protected_matches": 45,
+    "examples": [
+      "00pro.com",
+      "12138pro.com",
+      "1k-dailyprofit-pro.com",
+      "acclog001.shop-pro.jp",
+      "acclog002.shop-pro.jp"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pro[^.]*\\."
+  },
+  {
     "pattern": "pixel",
-    "domains": 512,
+    "domains": 510,
     "tranco_protected_matches": 201,
     "examples": [
       "ad-pixel.ru",
@@ -689,22 +689,9 @@
     "suggested_regex": "(^|\\.)[^.]*pixel[^.]*\\."
   },
   {
-    "pattern": "allegrolokalnie",
-    "domains": 508,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "allegro.allegrolokalnie-oferty.click",
-      "allegrolokalnie.01836431344.surf",
-      "allegrolokalnie.0873455.rest",
-      "allegrolokalnie.0oferta2937zvw993.forum",
-      "allegrolokalnie.0oferta92847zcw299.forum"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*allegrolokalnie[^.]*\\."
-  },
-  {
     "pattern": "news",
     "domains": 503,
-    "tranco_protected_matches": 131,
+    "tranco_protected_matches": 130,
     "examples": [
       "001news.com",
       "020news.com",
@@ -717,7 +704,7 @@
   {
     "pattern": "event",
     "domains": 499,
-    "tranco_protected_matches": 257,
+    "tranco_protected_matches": 256,
     "examples": [
       "allegrolokalnie.pl-928265272event66241272.biz",
       "analytics-event.com",
@@ -729,8 +716,8 @@
   },
   {
     "pattern": "adserver",
-    "domains": 474,
-    "tranco_protected_matches": 121,
+    "domains": 472,
+    "tranco_protected_matches": 120,
     "examples": [
       "acasa-adserver.deleteweb.it",
       "ace-adserver.com",
@@ -743,7 +730,7 @@
   {
     "pattern": "logs",
     "domains": 454,
-    "tranco_protected_matches": 216,
+    "tranco_protected_matches": 213,
     "examples": [
       "124220078916-cloudia-logs.s3.eu-central-1.amazonaws.com",
       "2020logs.duckdns.org",
@@ -755,8 +742,8 @@
   },
   {
     "pattern": "service",
-    "domains": 447,
-    "tranco_protected_matches": 187,
+    "domains": 448,
+    "tranco_protected_matches": 191,
     "examples": [
       "360service.report360.io",
       "414259695207-crash-report-service-crashes.s3.us-west-2.amazonaws.com",
@@ -769,7 +756,7 @@
   {
     "pattern": "secure",
     "domains": 445,
-    "tranco_protected_matches": 68,
+    "tranco_protected_matches": 69,
     "examples": [
       "139644804765798-dot-we-secure-file-sh4456.appspot.com",
       "158743g43.secure0034.hubspot.net",
@@ -780,22 +767,9 @@
     "suggested_regex": "(^|\\.)[^.]*secure[^.]*\\."
   },
   {
-    "pattern": "oferta",
-    "domains": 441,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "8364-oferta.shop",
-      "alebilet-oferta234234324.duckdns.org",
-      "alebilet.oferta005629865.rest",
-      "alebilet.oferta04.shop",
-      "alebilet.oferta27794691.lat"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*oferta[^.]*\\."
-  },
-  {
     "pattern": "cloud",
-    "domains": 428,
-    "tranco_protected_matches": 214,
+    "domains": 427,
+    "tranco_protected_matches": 212,
     "examples": [
       "003d6db553fcd8ae426bf76f121e0878-dot-cloud-365-000.el.r.appspot.com",
       "021cloud.com",
@@ -819,17 +793,17 @@
     "suggested_regex": "(^|\\.)[^.]*statistik[^.]*\\."
   },
   {
-    "pattern": "allegro",
-    "domains": 409,
-    "tranco_protected_matches": 6,
+    "pattern": "allegrolokalnie",
+    "domains": 412,
+    "tranco_protected_matches": 0,
     "examples": [
-      "ads.allegro.pl",
-      "allegro-abnamro-allegrolokalni.ph",
-      "allegro-absa.ph",
-      "allegro-allegrolokalni-privatejettoca.ph",
-      "allegro-alrajhibank-docusignsetup.ph"
+      "allegro.allegrolokalnie-oferty.click",
+      "allegrolokalnie.01836431344.surf",
+      "allegrolokalnie.0873455.rest",
+      "allegrolokalnie.0oferta2937zvw993.forum",
+      "allegrolokalnie.0oferta92847zcw299.forum"
     ],
-    "suggested_regex": "(^|\\.)[^.]*allegro[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*allegrolokalnie[^.]*\\."
   },
   {
     "pattern": "live",
@@ -859,7 +833,7 @@
   },
   {
     "pattern": "media",
-    "domains": 388,
+    "domains": 389,
     "tranco_protected_matches": 89,
     "examples": [
       "04media.com",
@@ -871,8 +845,21 @@
     "suggested_regex": "(^|\\.)[^.]*media[^.]*\\."
   },
   {
+    "pattern": "oferta",
+    "domains": 385,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "8364-oferta.shop",
+      "alebilet-oferta234234324.duckdns.org",
+      "alebilet.oferta04.shop",
+      "alebilet.oferta31.shop",
+      "alebilet.oferta39.shop"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*oferta[^.]*\\."
+  },
+  {
     "pattern": "digital",
-    "domains": 378,
+    "domains": 379,
     "tranco_protected_matches": 57,
     "examples": [
       "0digital1.com",
@@ -885,8 +872,8 @@
   },
   {
     "pattern": "click",
-    "domains": 374,
-    "tranco_protected_matches": 56,
+    "domains": 371,
+    "tranco_protected_matches": 55,
     "examples": [
       "1000click.ir",
       "10click.ir",
@@ -910,19 +897,6 @@
     "suggested_regex": "(^|\\.)[^.]*close[^.]*\\."
   },
   {
-    "pattern": "platform",
-    "domains": 359,
-    "tranco_protected_matches": 116,
-    "examples": [
-      "191126-kalyndraxa-ai-trading-platform.tecnoticias.net",
-      "a1platform.co.kr",
-      "ad-platform-operations-center.pages.dev",
-      "ad-platform-service-prod-east.svc.thor.comcast.com",
-      "ad-platform-service.svc.thor.comcast.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*platform[^.]*\\."
-  },
-  {
     "pattern": "futureisready",
     "domains": 356,
     "tranco_protected_matches": 0,
@@ -937,8 +911,8 @@
   },
   {
     "pattern": "dev",
-    "domains": 339,
-    "tranco_protected_matches": 93,
+    "domains": 342,
+    "tranco_protected_matches": 96,
     "examples": [
       "00nvk529ieyf-pages-dev.translate.goog",
       "13d1fewbm0vsl-pages-dev.translate.goog",
@@ -947,6 +921,45 @@
       "3mao7q2ue4v4-pages-dev.translate.goog"
     ],
     "suggested_regex": "(^|\\.)[^.]*dev[^.]*\\."
+  },
+  {
+    "pattern": "allegro",
+    "domains": 339,
+    "tranco_protected_matches": 6,
+    "examples": [
+      "ads.allegro.pl",
+      "allegro-abnamro-allegrolokalni.ph",
+      "allegro-absa.ph",
+      "allegro-allegrolokalni-privatejettoca.ph",
+      "allegro-alrajhibank-docusignsetup.ph"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*allegro[^.]*\\."
+  },
+  {
+    "pattern": "platform",
+    "domains": 338,
+    "tranco_protected_matches": 115,
+    "examples": [
+      "191126-kalyndraxa-ai-trading-platform.tecnoticias.net",
+      "a1platform.co.kr",
+      "ad-platform-operations-center.pages.dev",
+      "ad-platform-service-prod-east.svc.thor.comcast.com",
+      "ad-platform-service.svc.thor.comcast.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*platform[^.]*\\."
+  },
+  {
+    "pattern": "truly",
+    "domains": 338,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "truly0-alias15.cfd",
+      "truly0-aliquid46.cfd",
+      "truly0-at4.cfd",
+      "truly0-aut85.cfd",
+      "truly0-aut93.cfd"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*truly[^.]*\\."
   },
   {
     "pattern": "rum",
@@ -963,8 +976,8 @@
   },
   {
     "pattern": "tags",
-    "domains": 325,
-    "tranco_protected_matches": 257,
+    "domains": 321,
+    "tranco_protected_matches": 253,
     "examples": [
       "alt-tags.accessiblyapp.com",
       "cisco-tags.cisco.com",
@@ -973,6 +986,19 @@
       "shopify-fast-tags.deliverr.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*tags[^.]*\\."
+  },
+  {
+    "pattern": "amazon",
+    "domains": 319,
+    "tranco_protected_matches": 265,
+    "examples": [
+      "aan.amazon.co.jp",
+      "aan.amazon.co.uk",
+      "aan.amazon.com",
+      "aan.amazon.de",
+      "aan.amazon.es"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*amazon[^.]*\\."
   },
   {
     "pattern": "fdel",
@@ -988,21 +1014,8 @@
     "suggested_regex": "(^|\\.)[^.]*fdel[^.]*\\."
   },
   {
-    "pattern": "amazon",
-    "domains": 317,
-    "tranco_protected_matches": 264,
-    "examples": [
-      "aan.amazon.co.jp",
-      "aan.amazon.co.uk",
-      "aan.amazon.com",
-      "aan.amazon.de",
-      "aan.amazon.es"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*amazon[^.]*\\."
-  },
-  {
     "pattern": "btc",
-    "domains": 316,
+    "domains": 317,
     "tranco_protected_matches": 2,
     "examples": [
       "0-btc.com",
@@ -1028,8 +1041,8 @@
   },
   {
     "pattern": "login",
-    "domains": 309,
-    "tranco_protected_matches": 43,
+    "domains": 308,
+    "tranco_protected_matches": 44,
     "examples": [
       "1win-login.fr",
       "4-en-login-app.de",
@@ -1038,19 +1051,6 @@
       "ams-login.dotomi.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*login[^.]*\\."
-  },
-  {
-    "pattern": "mail",
-    "domains": 302,
-    "tranco_protected_matches": 86,
-    "examples": [
-      "010mail.com",
-      "10mail.org",
-      "129-tracking01.mail2many.de",
-      "1l-hit.mail.ru",
-      "1l-view.mail.ru"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*mail[^.]*\\."
   },
   {
     "pattern": "global",
@@ -1064,6 +1064,19 @@
       "ad-game-activities-global-static.lilith.com.w.kunluncan.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*global[^.]*\\."
+  },
+  {
+    "pattern": "mail",
+    "domains": 300,
+    "tranco_protected_matches": 85,
+    "examples": [
+      "010mail.com",
+      "10mail.org",
+      "129-tracking01.mail2many.de",
+      "147-tracking01.mail2many.de",
+      "1l-hit.mail.ru"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*mail[^.]*\\."
   },
   {
     "pattern": "greylabeldelivery",
@@ -1080,8 +1093,8 @@
   },
   {
     "pattern": "tag",
-    "domains": 287,
-    "tranco_protected_matches": 92,
+    "domains": 290,
+    "tranco_protected_matches": 93,
     "examples": [
       "145-ct.c3tag.com",
       "1tag.ai",
@@ -1106,7 +1119,7 @@
   },
   {
     "pattern": "covid",
-    "domains": 286,
+    "domains": 285,
     "tranco_protected_matches": 2,
     "examples": [
       "against-covid19.com",
@@ -1116,19 +1129,6 @@
       "business-facebook-covid19.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*covid[^.]*\\."
-  },
-  {
-    "pattern": "tech",
-    "domains": 284,
-    "tranco_protected_matches": 29,
-    "examples": [
-      "01tech.com",
-      "898tech.com",
-      "ad-serving.bangdao-tech.com",
-      "ad-tech-windev.weather.com",
-      "ad-tech.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*tech[^.]*\\."
   },
   {
     "pattern": "mobile",
@@ -1142,19 +1142,6 @@
       "adimg.mobile.sina.cn"
     ],
     "suggested_regex": "(^|\\.)[^.]*mobile[^.]*\\."
-  },
-  {
-    "pattern": "system",
-    "domains": 281,
-    "tranco_protected_matches": 17,
-    "examples": [
-      "afrifundcapital-x-system.com",
-      "ai-posture-system.pages.dev",
-      "ai-profit-system.com",
-      "ai-profit-system.org",
-      "aiprofit-system.co.uk"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*system[^.]*\\."
   },
   {
     "pattern": "vivoglobal",
@@ -1209,21 +1196,8 @@
     "suggested_regex": "(^|\\.)[^.]*fmnl[^.]*\\."
   },
   {
-    "pattern": "free",
-    "domains": 272,
-    "tranco_protected_matches": 102,
-    "examples": [
-      "000.gaysexe.free.fr",
-      "000free.us",
-      "000tristanprod.free.fr",
-      "005.free-counter.co.uk",
-      "006.free-counter.co.uk"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*free[^.]*\\."
-  },
-  {
     "pattern": "bet",
-    "domains": 270,
+    "domains": 273,
     "tranco_protected_matches": 5,
     "examples": [
       "000bet.com",
@@ -1235,8 +1209,47 @@
     "suggested_regex": "(^|\\.)[^.]*bet[^.]*\\."
   },
   {
+    "pattern": "free",
+    "domains": 271,
+    "tranco_protected_matches": 102,
+    "examples": [
+      "000.gaysexe.free.fr",
+      "000free.us",
+      "000tristanprod.free.fr",
+      "005.free-counter.co.uk",
+      "006.free-counter.co.uk"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*free[^.]*\\."
+  },
+  {
+    "pattern": "tech",
+    "domains": 268,
+    "tranco_protected_matches": 28,
+    "examples": [
+      "01tech.com",
+      "898tech.com",
+      "ad-serving.bangdao-tech.com",
+      "ad-tech-windev.weather.com",
+      "ad-tech.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*tech[^.]*\\."
+  },
+  {
+    "pattern": "beacon",
+    "domains": 266,
+    "tranco_protected_matches": 123,
+    "examples": [
+      "a.wikia-beacon.com",
+      "analytics-beacon.msha.ke",
+      "analytics-beacon.p.uliza.jp",
+      "avro-beacon-production.wishabi.com",
+      "aws3-i-lb-noti-beacon-proxy-81c95c8f8625ff4d.elb.eu-west-1.amazonaws.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*beacon[^.]*\\."
+  },
+  {
     "pattern": "production",
-    "domains": 264,
+    "domains": 265,
     "tranco_protected_matches": 94,
     "examples": [
       "abproxy.production-public.tubi.io",
@@ -1249,7 +1262,7 @@
   },
   {
     "pattern": "link",
-    "domains": 262,
+    "domains": 263,
     "tranco_protected_matches": 23,
     "examples": [
       "001link.com",
@@ -1261,34 +1274,21 @@
     "suggested_regex": "(^|\\.)[^.]*link[^.]*\\."
   },
   {
-    "pattern": "beacon",
-    "domains": 262,
-    "tranco_protected_matches": 121,
+    "pattern": "client",
+    "domains": 257,
+    "tranco_protected_matches": 123,
     "examples": [
-      "a.wikia-beacon.com",
-      "analytics-beacon.msha.ke",
-      "analytics-beacon.p.uliza.jp",
-      "avro-beacon-production.wishabi.com",
-      "aws3-i-lb-noti-beacon-proxy-81c95c8f8625ff4d.elb.eu-west-1.amazonaws.com"
+      "22qq-client.com",
+      "a19-client-log.s3v2.nie.netease.com",
+      "acces-client-91408.web.app",
+      "ad-client-in.norest.shop",
+      "ad-client-in.skuyapi.my.id"
     ],
-    "suggested_regex": "(^|\\.)[^.]*beacon[^.]*\\."
-  },
-  {
-    "pattern": "aldi",
-    "domains": 260,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "aldi-budget.com",
-      "aldi-flashsale.shop",
-      "aldi-ie.celtrona.com",
-      "aldi-ie.purviscleaningservices.com",
-      "aldi-ie.westelmsleep.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*aldi[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*client[^.]*\\."
   },
   {
     "pattern": "edge",
-    "domains": 258,
+    "domains": 257,
     "tranco_protected_matches": 172,
     "examples": [
       "360edge.cn",
