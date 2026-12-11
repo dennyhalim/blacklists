@@ -1,7 +1,7 @@
 [
   {
     "pattern": "whatsapp",
-    "domains": 4314,
+    "domains": 4332,
     "tranco_protected_matches": 4,
     "examples": [
       "01-whatsapp.com",
@@ -14,8 +14,8 @@
   },
   {
     "pattern": "app",
-    "domains": 3811,
-    "tranco_protected_matches": 11,
+    "domains": 3875,
+    "tranco_protected_matches": 10,
     "examples": [
       "00.app.dev.rhone.email",
       "007jl-app.com",
@@ -27,33 +27,33 @@
   },
   {
     "pattern": "casino",
-    "domains": 3362,
+    "domains": 3319,
     "tranco_protected_matches": 0,
     "examples": [
       "000-online-casino.com",
-      "100casino.aquila.it",
       "188bet-casino-live.com",
       "1bet-casino.dk",
-      "1go-casino-15da.click"
+      "1go-casino-15da.click",
+      "1go-casino-17dd.click"
     ],
     "suggested_regex": "(^|\\.)[^.]*casino[^.]*\\."
   },
   {
     "pattern": "live",
-    "domains": 2805,
+    "domains": 2794,
     "tranco_protected_matches": 2,
     "examples": [
       "0110live.com",
       "02live.com.co",
       "02live.us",
       "03live.us",
-      "05live.co"
+      "05live.online"
     ],
     "suggested_regex": "(^|\\.)[^.]*live[^.]*\\."
   },
   {
     "pattern": "online",
-    "domains": 2654,
+    "domains": 2639,
     "tranco_protected_matches": 10,
     "examples": [
       "000-online-casino.com",
@@ -66,7 +66,7 @@
   },
   {
     "pattern": "bet",
-    "domains": 2417,
+    "domains": 2421,
     "tranco_protected_matches": 1,
     "examples": [
       "001bet01.cc",
@@ -79,7 +79,7 @@
   },
   {
     "pattern": "gov",
-    "domains": 2053,
+    "domains": 2070,
     "tranco_protected_matches": 2,
     "examples": [
       "168gov.com",
@@ -92,7 +92,7 @@
   },
   {
     "pattern": "google",
-    "domains": 1805,
+    "domains": 1841,
     "tranco_protected_matches": 3,
     "examples": [
       "0066-google.com",
@@ -105,8 +105,8 @@
   },
   {
     "pattern": "web",
-    "domains": 1719,
-    "tranco_protected_matches": 14,
+    "domains": 1715,
+    "tranco_protected_matches": 15,
     "examples": [
       "01web-zoom.us",
       "01zoom-web.us",
@@ -118,21 +118,21 @@
   },
   {
     "pattern": "login",
-    "domains": 1587,
+    "domains": 1603,
     "tranco_protected_matches": 4,
     "examples": [
       "0ztxb8hx.teams-login.xyz",
       "1-xbet-login.click",
+      "10instagram-no-login-update-policy-policy-media.ph",
       "1111-bet-login.click",
-      "1password-login.com",
-      "1win-app-login.click"
+      "1netflix-clone-auth-login-tech-help-desk-verify.ph"
     ],
     "suggested_regex": "(^|\\.)[^.]*login[^.]*\\."
   },
   {
     "pattern": "api",
-    "domains": 1503,
-    "tranco_protected_matches": 21,
+    "domains": 1495,
+    "tranco_protected_matches": 20,
     "examples": [
       "1inch.io-v3-api-connects-wallet.com",
       "227api.com",
@@ -144,7 +144,7 @@
   },
   {
     "pattern": "coinbase",
-    "domains": 1357,
+    "domains": 1356,
     "tranco_protected_matches": 5,
     "examples": [
       "002271-coinbase.com",
@@ -157,7 +157,7 @@
   },
   {
     "pattern": "office",
-    "domains": 1113,
+    "domains": 1111,
     "tranco_protected_matches": 1,
     "examples": [
       "001office.cn",
@@ -170,7 +170,7 @@
   },
   {
     "pattern": "apple",
-    "domains": 1093,
+    "domains": 1074,
     "tranco_protected_matches": 0,
     "examples": [
       "028apple.cn",
@@ -183,7 +183,7 @@
   },
   {
     "pattern": "xoilac",
-    "domains": 1028,
+    "domains": 1044,
     "tranco_protected_matches": 0,
     "examples": [
       "1xoilac.com",
@@ -196,7 +196,7 @@
   },
   {
     "pattern": "ledger",
-    "domains": 955,
+    "domains": 966,
     "tranco_protected_matches": 1,
     "examples": [
       "0183571-ledger.com",
@@ -209,33 +209,33 @@
   },
   {
     "pattern": "link",
-    "domains": 830,
-    "tranco_protected_matches": 5,
+    "domains": 817,
+    "tranco_protected_matches": 4,
     "examples": [
       "007jl-link.com",
-      "1.link-chat.top",
       "100jili-link.com",
       "100link.click",
-      "11ph-link.com"
+      "11ph-link.com",
+      "188jili-link.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*link[^.]*\\."
   },
   {
     "pattern": "win",
-    "domains": 799,
+    "domains": 804,
     "tranco_protected_matches": 3,
     "examples": [
       "0878win.com",
       "1-win-indonesia.com",
       "1-win.pro",
       "1-win.uk",
-      "123win.co.com"
+      "10win16.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*win[^.]*\\."
   },
   {
     "pattern": "secure",
-    "domains": 741,
+    "domains": 749,
     "tranco_protected_matches": 5,
     "examples": [
       "09auth-secure.com",
@@ -247,21 +247,8 @@
     "suggested_regex": "(^|\\.)[^.]*secure[^.]*\\."
   },
   {
-    "pattern": "pin",
-    "domains": 737,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "51shi-pin.hl.cn",
-      "casino-pin-up.com.ua",
-      "club-pin-notice.com",
-      "create-pin-apple.com",
-      "discount-pin.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*pin[^.]*\\."
-  },
-  {
     "pattern": "oferta",
-    "domains": 737,
+    "domains": 743,
     "tranco_protected_matches": 0,
     "examples": [
       "712781002-oferta-apple-macbook-m3-16gb-512gb.click",
@@ -274,7 +261,7 @@
   },
   {
     "pattern": "pro",
-    "domains": 713,
+    "domains": 722,
     "tranco_protected_matches": 0,
     "examples": [
       "1k-dailyprofit-pro.com",
@@ -287,7 +274,7 @@
   },
   {
     "pattern": "binance",
-    "domains": 711,
+    "domains": 718,
     "tranco_protected_matches": 0,
     "examples": [
       "0190-binance.com",
@@ -299,15 +286,28 @@
     "suggested_regex": "(^|\\.)[^.]*binance[^.]*\\."
   },
   {
+    "pattern": "pin",
+    "domains": 704,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "51shi-pin.hl.cn",
+      "casino-pin-up.com.ua",
+      "club-pin-notice.com",
+      "create-pin-apple.com",
+      "discount-pin.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pin[^.]*\\."
+  },
+  {
     "pattern": "support",
-    "domains": 693,
+    "domains": 655,
     "tranco_protected_matches": 4,
     "examples": [
       "10support.com",
       "119support.com",
       "11support.com",
       "123support.se",
-      "1password-support.com"
+      "1st-support-shop.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*support[^.]*\\."
   },
@@ -339,7 +339,7 @@
   },
   {
     "pattern": "vip",
-    "domains": 621,
+    "domains": 630,
     "tranco_protected_matches": 1,
     "examples": [
       "010365vip.com",
@@ -352,7 +352,7 @@
   },
   {
     "pattern": "mail",
-    "domains": 615,
+    "domains": 611,
     "tranco_protected_matches": 7,
     "examples": [
       "0209109391-mail.help",
@@ -364,8 +364,21 @@
     "suggested_regex": "(^|\\.)[^.]*mail[^.]*\\."
   },
   {
+    "pattern": "portal",
+    "domains": 607,
+    "tranco_protected_matches": 6,
+    "examples": [
+      "1-888-343-8815-portal-scotiabank.com",
+      "1portal.co",
+      "1secure-rbcclient-portal.help",
+      "32facebook-safety-verification-system-team-portal.ph",
+      "41786-portal-google.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*portal[^.]*\\."
+  },
+  {
     "pattern": "wallet",
-    "domains": 594,
+    "domains": 607,
     "tranco_protected_matches": 3,
     "examples": [
       "1inch-com-wallet-connect.trade",
@@ -377,17 +390,17 @@
     "suggested_regex": "(^|\\.)[^.]*wallet[^.]*\\."
   },
   {
-    "pattern": "account",
-    "domains": 587,
-    "tranco_protected_matches": 5,
+    "pattern": "shop",
+    "domains": 583,
+    "tranco_protected_matches": 3,
     "examples": [
-      "1800-usb-account.click",
-      "3610dcmtcpaypal-verify-account.suspicious-domain.xyz",
-      "543210facebook-account-verification-urgent-response.ph",
-      "76543210facebook-pay-confirm-access-account-verify-ph.ph",
-      "76facebook-account-verification-critical-notification.ph"
+      "000033shop.com",
+      "1-rx-shop.com",
+      "1shop.de",
+      "1st-support-shop.com",
+      "1zu1shop.de"
     ],
-    "suggested_regex": "(^|\\.)[^.]*account[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*shop[^.]*\\."
   },
   {
     "pattern": "booking",
@@ -403,34 +416,21 @@
     "suggested_regex": "(^|\\.)[^.]*booking[^.]*\\."
   },
   {
-    "pattern": "shop",
-    "domains": 581,
-    "tranco_protected_matches": 3,
-    "examples": [
-      "000033shop.com",
-      "1-rx-shop.com",
-      "1shop.de",
-      "1st-support-shop.com",
-      "1zu1shop.de"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*shop[^.]*\\."
-  },
-  {
-    "pattern": "portal",
-    "domains": 572,
+    "pattern": "account",
+    "domains": 580,
     "tranco_protected_matches": 5,
     "examples": [
-      "1-888-343-8815-portal-scotiabank.com",
-      "1portal.co",
-      "1secure-rbcclient-portal.help",
-      "41786-portal-google.com",
-      "49-portal.kpk.dev"
+      "1800-usb-account.click",
+      "3610dcmtcpaypal-verify-account.suspicious-domain.xyz",
+      "8ows5bbbmim0qo01.sundhed-account-dk.com",
+      "acces-tomy-account.com",
+      "account-850.shop"
     ],
-    "suggested_regex": "(^|\\.)[^.]*portal[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*account[^.]*\\."
   },
   {
     "pattern": "rainbet",
-    "domains": 552,
+    "domains": 553,
     "tranco_protected_matches": 1,
     "examples": [
       "au-rainbet-casino.com",
@@ -442,21 +442,8 @@
     "suggested_regex": "(^|\\.)[^.]*rainbet[^.]*\\."
   },
   {
-    "pattern": "paypal",
-    "domains": 543,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "180paypal.com",
-      "1paypal.com",
-      "872732-paypal.com",
-      "account.paypal-inc.tribesiren.com",
-      "antifraud-paypal.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*paypal[^.]*\\."
-  },
-  {
     "pattern": "play",
-    "domains": 540,
+    "domains": 550,
     "tranco_protected_matches": 0,
     "examples": [
       "1win-play-uz.click",
@@ -468,8 +455,21 @@
     "suggested_regex": "(^|\\.)[^.]*play[^.]*\\."
   },
   {
+    "pattern": "paypal",
+    "domains": 544,
+    "tranco_protected_matches": 2,
+    "examples": [
+      "180paypal.com",
+      "1paypal.com",
+      "872732-paypal.com",
+      "account.paypal-inc.tribesiren.com",
+      "antifraud-paypal.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*paypal[^.]*\\."
+  },
+  {
     "pattern": "gift",
-    "domains": 535,
+    "domains": 540,
     "tranco_protected_matches": 0,
     "examples": [
       "1-gift.xyz",
@@ -482,14 +482,14 @@
   },
   {
     "pattern": "okx",
-    "domains": 503,
+    "domains": 508,
     "tranco_protected_matches": 0,
     "examples": [
       "11-okx.com",
       "2026-okx.com.cn",
       "2okx.cn",
       "325664okx.com",
-      "3okx.cn"
+      "398431okx.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*okx[^.]*\\."
   },
@@ -508,7 +508,7 @@
   },
   {
     "pattern": "service",
-    "domains": 498,
+    "domains": 496,
     "tranco_protected_matches": 2,
     "examples": [
       "10022020rest21-service1002012510022020.eu",
@@ -520,47 +520,8 @@
     "suggested_regex": "(^|\\.)[^.]*service[^.]*\\."
   },
   {
-    "pattern": "pages",
-    "domains": 496,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "000111.pages.net.br",
-      "02213.pages.net.br",
-      "0310.pages.net.br",
-      "0359.pages.net.br",
-      "0614.pages.net.br"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*pages[^.]*\\."
-  },
-  {
-    "pattern": "yinghua",
-    "domains": 496,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1gvu.yinghua-l0119.cc",
-      "1gvu.yinghua-l0145.cc",
-      "1gvu.yinghua-l0223.cc",
-      "1gvu.yinghua-l0229.cc",
-      "1gvu.yinghua-l0248.cc"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*yinghua[^.]*\\."
-  },
-  {
-    "pattern": "game",
-    "domains": 495,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "007game4g.com",
-      "123bet-game.com",
-      "1999game.com.br",
-      "1win-game-am.click",
-      "1win-game.click"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*game[^.]*\\."
-  },
-  {
     "pattern": "storage",
-    "domains": 494,
+    "domains": 496,
     "tranco_protected_matches": 10,
     "examples": [
       "10storage.net",
@@ -572,22 +533,22 @@
     "suggested_regex": "(^|\\.)[^.]*storage[^.]*\\."
   },
   {
-    "pattern": "avtaohua",
-    "domains": 488,
-    "tranco_protected_matches": 0,
+    "pattern": "game",
+    "domains": 490,
+    "tranco_protected_matches": 1,
     "examples": [
-      "315b.avtaohua-l2783.cc",
-      "7w85.avtaohua-l2747.cc",
-      "885l.avtaohua-l2882.cc",
-      "8lia.avtaohua-l2736.cc",
-      "avtaohua-l0253.vip"
+      "007game4g.com",
+      "123bet-game.com",
+      "1999game.com.br",
+      "1win-game-am.click",
+      "1win-game.click"
     ],
-    "suggested_regex": "(^|\\.)[^.]*avtaohua[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*game[^.]*\\."
   },
   {
     "pattern": "info",
-    "domains": 485,
-    "tranco_protected_matches": 5,
+    "domains": 486,
+    "tranco_protected_matches": 4,
     "examples": [
       "0180info.de",
       "1inch-info.to",
@@ -598,21 +559,8 @@
     "suggested_regex": "(^|\\.)[^.]*info[^.]*\\."
   },
   {
-    "pattern": "verify",
-    "domains": 482,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "0official-facebook-access-bonus-verify-instant.ph",
-      "1dposhmark-verify.icu",
-      "1facebook-password-verify-user-zone-verify-auth.ph",
-      "28151sm-verify.sbs",
-      "28189sm-verify.sbs"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*verify[^.]*\\."
-  },
-  {
     "pattern": "hub",
-    "domains": 479,
+    "domains": 480,
     "tranco_protected_matches": 1,
     "examples": [
       "7mfv3d3swowfgs8a.com-cosmo-hub.biz",
@@ -624,21 +572,34 @@
     "suggested_regex": "(^|\\.)[^.]*hub[^.]*\\."
   },
   {
-    "pattern": "pay",
-    "domains": 474,
-    "tranco_protected_matches": 1,
+    "pattern": "avtaohua",
+    "domains": 478,
+    "tranco_protected_matches": 0,
     "examples": [
-      "3210facebook-pay-confirm-access-access-confirm-ph.ph",
-      "57833pay.com",
-      "6165pay.com",
-      "76543210facebook-pay-confirm-access-access-confirm-ph.ph",
-      "76543210facebook-pay-confirm-access-account-verify-ph.ph"
+      "315b.avtaohua-l2783.cc",
+      "885l.avtaohua-l2882.cc",
+      "8lia.avtaohua-l2736.cc",
+      "avtaohua-l0253.vip",
+      "avtaohua-l0329.vip"
     ],
-    "suggested_regex": "(^|\\.)[^.]*pay[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*avtaohua[^.]*\\."
+  },
+  {
+    "pattern": "verify",
+    "domains": 475,
+    "tranco_protected_matches": 2,
+    "examples": [
+      "1dposhmark-verify.icu",
+      "1netflix-clone-admin-web-verify-tech-help-check.ph",
+      "1netflix-clone-auth-login-tech-help-desk-verify.ph",
+      "28151sm-verify.sbs",
+      "28189sm-verify.sbs"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*verify[^.]*\\."
   },
   {
     "pattern": "kraken",
-    "domains": 468,
+    "domains": 471,
     "tranco_protected_matches": 0,
     "examples": [
       "035930kraken.com",
@@ -650,34 +611,21 @@
     "suggested_regex": "(^|\\.)[^.]*kraken[^.]*\\."
   },
   {
-    "pattern": "btc",
-    "domains": 454,
-    "tranco_protected_matches": 0,
+    "pattern": "pay",
+    "domains": 470,
+    "tranco_protected_matches": 1,
     "examples": [
-      "100-btc.com",
-      "100btc.com",
-      "175btc.com",
-      "191126-btc-kelix-q5.tecnoticias.net",
-      "256btc.com"
+      "57833pay.com",
+      "6165pay.com",
+      "777777pay.com",
+      "82126pay.com",
+      "88708pay.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*btc[^.]*\\."
-  },
-  {
-    "pattern": "facebook",
-    "domains": 453,
-    "tranco_protected_matches": 4,
-    "examples": [
-      "0facebook.com",
-      "0official-facebook-access-bonus-verify-instant.ph",
-      "12facebook.com",
-      "1facebook-password-verify-user-zone-verify-auth.ph",
-      "1facebook.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*facebook[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*pay[^.]*\\."
   },
   {
     "pattern": "vavada",
-    "domains": 446,
+    "domains": 466,
     "tranco_protected_matches": 0,
     "examples": [
       "1igrat-vavada.top",
@@ -690,7 +638,7 @@
   },
   {
     "pattern": "truly",
-    "domains": 441,
+    "domains": 461,
     "tranco_protected_matches": 0,
     "examples": [
       "truly0-alias15.cfd",
@@ -702,21 +650,34 @@
     "suggested_regex": "(^|\\.)[^.]*truly[^.]*\\."
   },
   {
-    "pattern": "pinco",
-    "domains": 439,
+    "pattern": "btc",
+    "domains": 456,
     "tranco_protected_matches": 0,
     "examples": [
-      "account2.pinco-kasinos-site.top",
-      "cn-login.pinco6.top",
-      "https-login.pinco-j5.top",
-      "pinco-0ddnf.fun",
-      "pinco-0ft31.fun"
+      "175btc.com",
+      "191126-btc-kelix-q5.tecnoticias.net",
+      "256btc.com",
+      "2btc.io",
+      "320btc.net"
     ],
-    "suggested_regex": "(^|\\.)[^.]*pinco[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*btc[^.]*\\."
+  },
+  {
+    "pattern": "yinghua",
+    "domains": 451,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1gvu.yinghua-l0119.cc",
+      "1gvu.yinghua-l0145.cc",
+      "1gvu.yinghua-l0223.cc",
+      "1gvu.yinghua-l0229.cc",
+      "1gvu.yinghua-l0248.cc"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*yinghua[^.]*\\."
   },
   {
     "pattern": "test",
-    "domains": 428,
+    "domains": 433,
     "tranco_protected_matches": 27,
     "examples": [
       "01-test6.com",
@@ -728,9 +689,22 @@
     "suggested_regex": "(^|\\.)[^.]*test[^.]*\\."
   },
   {
+    "pattern": "pinco",
+    "domains": 428,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "account2.pinco-kasinos-site.top",
+      "cn-login.pinco6.top",
+      "https-login.pinco-j5.top",
+      "pinco-0ddnf.fun",
+      "pinco-0ft31.fun"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pinco[^.]*\\."
+  },
+  {
     "pattern": "fafa",
     "domains": 426,
-    "tranco_protected_matches": 0,
+    "tranco_protected_matches": 1,
     "examples": [
       "116688fafa.com",
       "168fafa168.com",
@@ -741,21 +715,8 @@
     "suggested_regex": "(^|\\.)[^.]*fafa[^.]*\\."
   },
   {
-    "pattern": "store",
-    "domains": 424,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "0092store.pk",
-      "16store.ru",
-      "2m-store.com",
-      "45r-store.shop",
-      "711be7b0-b19c-4b84-a72b-82b65ef96091.ru-store-one.sbs"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*store[^.]*\\."
-  },
-  {
     "pattern": "claim",
-    "domains": 423,
+    "domains": 426,
     "tranco_protected_matches": 2,
     "examples": [
       "4frontcu-claim.cfd",
@@ -767,21 +728,21 @@
     "suggested_regex": "(^|\\.)[^.]*claim[^.]*\\."
   },
   {
-    "pattern": "vote",
-    "domains": 418,
-    "tranco_protected_matches": 0,
+    "pattern": "store",
+    "domains": 421,
+    "tranco_protected_matches": 2,
     "examples": [
-      "aero-vote.app",
-      "alignedlayer-vote.live",
-      "app-vote-002.sbs",
-      "appbabylonlabs-vote.top",
-      "apyx-vote.app"
+      "0092store.pk",
+      "16store.ru",
+      "2m-store.com",
+      "45r-store.shop",
+      "711be7b0-b19c-4b84-a72b-82b65ef96091.ru-store-one.sbs"
     ],
-    "suggested_regex": "(^|\\.)[^.]*vote[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*store[^.]*\\."
   },
   {
     "pattern": "slot",
-    "domains": 416,
+    "domains": 419,
     "tranco_protected_matches": 0,
     "examples": [
       "070slot.info",
@@ -793,17 +754,17 @@
     "suggested_regex": "(^|\\.)[^.]*slot[^.]*\\."
   },
   {
-    "pattern": "telegram",
+    "pattern": "allegro",
     "domains": 415,
-    "tranco_protected_matches": 1,
+    "tranco_protected_matches": 0,
     "examples": [
-      "1-telegram.top",
-      "100telegram.com",
-      "a-telegram.hl.cn",
-      "ai-telegram-mentor.online",
-      "api-proxy-telegram.com"
+      "allegro-cbec.shop",
+      "allegro-dveri.ru",
+      "allegro-e-commerce-c-a6h2.bolt.host",
+      "allegro-lokalnie.039183d1-1.click",
+      "allegro-lokalnie.105427.cc"
     ],
-    "suggested_regex": "(^|\\.)[^.]*telegram[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*allegro[^.]*\\."
   },
   {
     "pattern": "staramall",
@@ -819,21 +780,47 @@
     "suggested_regex": "(^|\\.)[^.]*staramall[^.]*\\."
   },
   {
-    "pattern": "allegro",
-    "domains": 408,
+    "pattern": "facebook",
+    "domains": 414,
+    "tranco_protected_matches": 4,
+    "examples": [
+      "0facebook.com",
+      "12facebook.com",
+      "1facebook.com",
+      "2facebook.cn",
+      "32facebook-safety-verification-system-team-portal.ph"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*facebook[^.]*\\."
+  },
+  {
+    "pattern": "vote",
+    "domains": 413,
     "tranco_protected_matches": 0,
     "examples": [
-      "allegro-cbec.shop",
-      "allegro-dveri.ru",
-      "allegro-e-commerce-c-a6h2.bolt.host",
-      "allegro-lokalnie.039183d1-1.click",
-      "allegro-lokalnie.105427.cc"
+      "aero-vote.app",
+      "alignedlayer-vote.live",
+      "app-vote-002.sbs",
+      "apyx-vote.app",
+      "apyx-vote.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*allegro[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*vote[^.]*\\."
+  },
+  {
+    "pattern": "telegram",
+    "domains": 412,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "1-telegram.top",
+      "100telegram.com",
+      "a-telegram.hl.cn",
+      "ai-telegram-mentor.online",
+      "api-proxy-telegram.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*telegram[^.]*\\."
   },
   {
     "pattern": "microsoft",
-    "domains": 406,
+    "domains": 409,
     "tranco_protected_matches": 7,
     "examples": [
       "019252-microsoft.com",
@@ -846,7 +833,7 @@
   },
   {
     "pattern": "france",
-    "domains": 397,
+    "domains": 396,
     "tranco_protected_matches": 0,
     "examples": [
       "1800-france.com",
@@ -859,7 +846,7 @@
   },
   {
     "pattern": "polymarket",
-    "domains": 389,
+    "domains": 394,
     "tranco_protected_matches": 0,
     "examples": [
       "ai-polymarket.com",
@@ -872,33 +859,20 @@
   },
   {
     "pattern": "outlet",
-    "domains": 387,
+    "domains": 384,
     "tranco_protected_matches": 0,
     "examples": [
-      "212outlet.xyz",
       "3dfilament-outlet.shop",
       "3ts-outlet.com",
       "4fizjo-outlet.shop",
-      "4x4outlet.com.au"
+      "4x4outlet.com.au",
+      "ad-outlet.shop"
     ],
     "suggested_regex": "(^|\\.)[^.]*outlet[^.]*\\."
   },
   {
-    "pattern": "zoom",
-    "domains": 382,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "01web-zoom.us",
-      "01zoom-web.us",
-      "03web-zoom.us",
-      "03zoom.us",
-      "04web-zoom.us"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*zoom[^.]*\\."
-  },
-  {
     "pattern": "delivery",
-    "domains": 378,
+    "domains": 380,
     "tranco_protected_matches": 3,
     "examples": [
       "06-water-delivery.shop",
@@ -910,8 +884,21 @@
     "suggested_regex": "(^|\\.)[^.]*delivery[^.]*\\."
   },
   {
+    "pattern": "zoom",
+    "domains": 377,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "01web-zoom.us",
+      "01zoom-web.us",
+      "03web-zoom.us",
+      "03zoom.us",
+      "04web-zoom.us"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*zoom[^.]*\\."
+  },
+  {
     "pattern": "dev",
-    "domains": 375,
+    "domains": 376,
     "tranco_protected_matches": 51,
     "examples": [
       "00.app.dev.rhone.email",
@@ -921,6 +908,19 @@
       "ai-dev.overscaleconsulting.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*dev[^.]*\\."
+  },
+  {
+    "pattern": "netflix",
+    "domains": 372,
+    "tranco_protected_matches": 3,
+    "examples": [
+      "1netflix-clone-admin-web-verify-tech-help-check.ph",
+      "1netflix-clone-auth-login-tech-help-desk-verify.ph",
+      "3netflix.com",
+      "52netflix.com",
+      "52netflix.icu"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*netflix[^.]*\\."
   },
   {
     "pattern": "metamask",
@@ -936,73 +936,8 @@
     "suggested_regex": "(^|\\.)[^.]*metamask[^.]*\\."
   },
   {
-    "pattern": "netflix",
-    "domains": 372,
-    "tranco_protected_matches": 3,
-    "examples": [
-      "3netflix.com",
-      "52netflix.com",
-      "52netflix.icu",
-      "555netflix.com.cn",
-      "8netflix.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*netflix[^.]*\\."
-  },
-  {
-    "pattern": "amazon",
-    "domains": 371,
-    "tranco_protected_matches": 4,
-    "examples": [
-      "101amazon.com",
-      "52amazon.com",
-      "55bb-web-amazon-google-55bb.com",
-      "750amazon.com",
-      "a1amazon.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*amazon[^.]*\\."
-  },
-  {
-    "pattern": "crypto",
-    "domains": 370,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "01crypto.com",
-      "029461-crypto.com",
-      "05892-crypto.com",
-      "105729-crypto.com",
-      "11512-crypto.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*crypto[^.]*\\."
-  },
-  {
-    "pattern": "official",
-    "domains": 366,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "007bsb-log-in-official.top",
-      "0official-facebook-access-bonus-verify-instant.ph",
-      "123movies-official.xyz",
-      "1win-official-betting.click",
-      "432official-facebook-access-bonus-verify-instantly.ph"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*official[^.]*\\."
-  },
-  {
-    "pattern": "socolive",
-    "domains": 365,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1socolive.cc",
-      "1socolive.cv",
-      "1socolive.tv",
-      "3socolive.tv",
-      "bit-ly-socolive.lol"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*socolive[^.]*\\."
-  },
-  {
     "pattern": "allegrolokalnie",
-    "domains": 364,
+    "domains": 370,
     "tranco_protected_matches": 0,
     "examples": [
       "allegro.allegrolokalnie-oferty.click",
@@ -1014,30 +949,108 @@
     "suggested_regex": "(^|\\.)[^.]*allegrolokalnie[^.]*\\."
   },
   {
-    "pattern": "cards",
-    "domains": 363,
+    "pattern": "crypto",
+    "domains": 369,
+    "tranco_protected_matches": 2,
+    "examples": [
+      "01crypto.com",
+      "029461-crypto.com",
+      "105729-crypto.com",
+      "11512-crypto.com",
+      "128632-crypto.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*crypto[^.]*\\."
+  },
+  {
+    "pattern": "amazon",
+    "domains": 368,
+    "tranco_protected_matches": 4,
+    "examples": [
+      "101amazon.com",
+      "52amazon.com",
+      "55bb-web-amazon-google-55bb.com",
+      "750amazon.com",
+      "a1amazon.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*amazon[^.]*\\."
+  },
+  {
+    "pattern": "update",
+    "domains": 367,
+    "tranco_protected_matches": 13,
+    "examples": [
+      "10instagram-no-login-update-policy-policy-media.ph",
+      "1xbet-app-update-download.click",
+      "2025-update994.com",
+      "24update.net",
+      "543210instagram-no-login-update-policy-policy-media.ph"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*update[^.]*\\."
+  },
+  {
+    "pattern": "socolive",
+    "domains": 367,
     "tranco_protected_matches": 0,
     "examples": [
+      "1socolive.cc",
+      "1socolive.cv",
+      "1socolive.tv",
+      "3socolive.tv",
+      "4g.socolive68.live"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*socolive[^.]*\\."
+  },
+  {
+    "pattern": "cards",
+    "domains": 364,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "bitrefill-gift-cards.com",
       "cards-revolut.com",
       "cards-tw.cc",
       "cards-tw.org",
-      "com-cr-gift-cards-aave.com",
-      "com-cr-gift-cards-ada.com"
+      "com-cr-gift-cards-aave.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*cards[^.]*\\."
   },
   {
-    "pattern": "update",
-    "domains": 362,
-    "tranco_protected_matches": 13,
+    "pattern": "official",
+    "domains": 363,
+    "tranco_protected_matches": 0,
     "examples": [
-      "1xbet-app-update-download.click",
-      "2025-update994.com",
-      "24update.net",
-      "32facebook-password-verify-user-zone-login-update.ph",
-      "3facebook-password-verify-user-zone-update-delete.ph"
+      "007bsb-log-in-official.top",
+      "123movies-official.xyz",
+      "1win-official-betting.click",
+      "95supreme-official.org",
+      "a.maxslots-official.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*update[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*official[^.]*\\."
+  },
+  {
+    "pattern": "top",
+    "domains": 355,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "1win-top-promo.ru",
+      "1xbet-top.click",
+      "222-spin-winvip-top.xyz",
+      "22bet-top-casino.com",
+      "22bet-top.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*top[^.]*\\."
+  },
+  {
+    "pattern": "the",
+    "domains": 353,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "1the-star168s.online",
+      "admin.the-echo-market.com",
+      "app-the-lott.xyz",
+      "apple-users-need-the-coinbase-wallet-app.bentobookshop.com",
+      "apply-to-visit-or-stay-in-the-uk-home-office.online"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*the[^.]*\\."
   },
   {
     "pattern": "whats",
@@ -1053,8 +1066,21 @@
     "suggested_regex": "(^|\\.)[^.]*whats[^.]*\\."
   },
   {
+    "pattern": "china",
+    "domains": 350,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "021china.net",
+      "1xbet-china520.bar",
+      "1xbet-china520.lol",
+      "1xbet-china520.site",
+      "6t-china520.bar"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*china[^.]*\\."
+  },
+  {
     "pattern": "finance",
-    "domains": 351,
+    "domains": 349,
     "tranco_protected_matches": 0,
     "examples": [
       "12finance.com",
@@ -1066,73 +1092,8 @@
     "suggested_regex": "(^|\\.)[^.]*finance[^.]*\\."
   },
   {
-    "pattern": "top",
-    "domains": 351,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "1win-top-promo.ru",
-      "1xbet-top.click",
-      "222-spin-winvip-top.xyz",
-      "22bet-top-casino.com",
-      "22bet-top.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*top[^.]*\\."
-  },
-  {
-    "pattern": "china",
-    "domains": 350,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "021china.net",
-      "1xbet-china520.bar",
-      "1xbet-china520.lol",
-      "1xbet-china520.site",
-      "6t-china520.bar"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*china[^.]*\\."
-  },
-  {
-    "pattern": "the",
-    "domains": 341,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "1the-star168s.online",
-      "admin.the-echo-market.com",
-      "app-the-lott.xyz",
-      "apple-users-need-the-coinbase-wallet-app.bentobookshop.com",
-      "apply-to-visit-or-stay-in-the-uk-home-office.online"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*the[^.]*\\."
-  },
-  {
-    "pattern": "vinted",
-    "domains": 341,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "account-verification-vinted.shop",
-      "bot-vinted.com",
-      "links.vinted.labledelivery.de",
-      "offer-vinted.com",
-      "polska-vinted-hjso21.alessandralist.top"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vinted[^.]*\\."
-  },
-  {
-    "pattern": "tech",
-    "domains": 340,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "243tech.com",
-      "247tech.me",
-      "aeronexus-tech.com",
-      "afrisynapseai-tech.com",
-      "ai.sql-tech.asia"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*tech[^.]*\\."
-  },
-  {
     "pattern": "cloud",
-    "domains": 339,
+    "domains": 343,
     "tranco_protected_matches": 11,
     "examples": [
       "066cloud.com",
@@ -1144,47 +1105,47 @@
     "suggested_regex": "(^|\\.)[^.]*cloud[^.]*\\."
   },
   {
+    "pattern": "tech",
+    "domains": 342,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1netflix-clone-admin-web-verify-tech-help-check.ph",
+      "1netflix-clone-auth-login-tech-help-desk-verify.ph",
+      "243tech.com",
+      "247tech.me",
+      "54321netflix-clone-auth-tech-verify-login-desk-help.ph"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*tech[^.]*\\."
+  },
+  {
+    "pattern": "vinted",
+    "domains": 340,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "account-verification-vinted.shop",
+      "bot-vinted.com",
+      "links.vinted.labledelivery.de",
+      "offer-vinted.com",
+      "polska-vinted-hjso21.alessandralist.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vinted[^.]*\\."
+  },
+  {
     "pattern": "azino",
     "domains": 338,
     "tranco_protected_matches": 0,
     "examples": [
       "azino-777-best.click",
       "azino-777-bet.click",
-      "azino-777-lh3j.top",
-      "azino-777-new.click",
-      "azino-777-qeb4.cfd"
+      "azino-777-e85.top",
+      "azino-777-freespin.click",
+      "azino-777-lh3j.top"
     ],
     "suggested_regex": "(^|\\.)[^.]*azino[^.]*\\."
   },
   {
-    "pattern": "auth",
-    "domains": 335,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "09auth-secure.com",
-      "0auth-chromium.com",
-      "0auth2.cfd",
-      "0auth2.click",
-      "0penmail02auth.icu"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*auth[^.]*\\."
-  },
-  {
-    "pattern": "get",
-    "domains": 330,
-    "tranco_protected_matches": 3,
-    "examples": [
-      "a-101-haftannyldizlari.s-get-pays.xyz",
-      "acquirepackage-get.com",
-      "acquiretransfer-get.com",
-      "airdrop-get.com",
-      "app.monad.xyz-get.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*get[^.]*\\."
-  },
-  {
     "pattern": "digital",
-    "domains": 328,
+    "domains": 335,
     "tranco_protected_matches": 0,
     "examples": [
       "2911digital.com",
@@ -1196,21 +1157,8 @@
     "suggested_regex": "(^|\\.)[^.]*digital[^.]*\\."
   },
   {
-    "pattern": "trustwallet",
-    "domains": 325,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "007-trustwallet.com",
-      "11trustwallet.com",
-      "2-trustwallet.com",
-      "2.trustwallet.koywe.com",
-      "3-trustwallet.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*trustwallet[^.]*\\."
-  },
-  {
     "pattern": "mobile",
-    "domains": 325,
+    "domains": 334,
     "tranco_protected_matches": 0,
     "examples": [
       "1xbet-mobile-download.click",
@@ -1222,8 +1170,47 @@
     "suggested_regex": "(^|\\.)[^.]*mobile[^.]*\\."
   },
   {
+    "pattern": "get",
+    "domains": 333,
+    "tranco_protected_matches": 3,
+    "examples": [
+      "a-101-haftannyldizlari.s-get-pays.xyz",
+      "acquirepackage-get.com",
+      "acquiretransfer-get.com",
+      "airdrop-get.com",
+      "app.monad.xyz-get.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*get[^.]*\\."
+  },
+  {
+    "pattern": "trustwallet",
+    "domains": 326,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "007-trustwallet.com",
+      "11trustwallet.com",
+      "2-trustwallet.com",
+      "2.trustwallet.koywe.com",
+      "3-trustwallet.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*trustwallet[^.]*\\."
+  },
+  {
+    "pattern": "auth",
+    "domains": 325,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "09auth-secure.com",
+      "0auth-chromium.com",
+      "0auth2.cfd",
+      "0auth2.click",
+      "0penmail02auth.icu"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*auth[^.]*\\."
+  },
+  {
     "pattern": "apps",
-    "domains": 322,
+    "domains": 325,
     "tranco_protected_matches": 0,
     "examples": [
       "1xbet-apps-download.click",
@@ -1235,21 +1222,8 @@
     "suggested_regex": "(^|\\.)[^.]*apps[^.]*\\."
   },
   {
-    "pattern": "connect",
-    "domains": 318,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1connect-software.de",
-      "1inch-com-wallet-connect.trade",
-      "1inch-connect.com",
-      "abonnementssektion-connect-dk.info",
-      "account-connect.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*connect[^.]*\\."
-  },
-  {
     "pattern": "whatapp",
-    "domains": 317,
+    "domains": 318,
     "tranco_protected_matches": 0,
     "examples": [
       "accessible-whatapp.hl.cn",
@@ -1261,8 +1235,47 @@
     "suggested_regex": "(^|\\.)[^.]*whatapp[^.]*\\."
   },
   {
-    "pattern": "rewards",
+    "pattern": "connect",
+    "domains": 317,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1connect-software.de",
+      "1connect.pl",
+      "1inch-com-wallet-connect.trade",
+      "1inch-connect.com",
+      "abonnementssektion-connect-dk.info"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*connect[^.]*\\."
+  },
+  {
+    "pattern": "home",
     "domains": 309,
+    "tranco_protected_matches": 14,
+    "examples": [
+      "0398home.com",
+      "0934home.com",
+      "0937home.com",
+      "1litteno.home-walil1.jp",
+      "5eplay-home.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*home[^.]*\\."
+  },
+  {
+    "pattern": "gpt",
+    "domains": 308,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "15215036882.gpt138.xyz",
+      "191126-mytrix-halo-gpt.geekever.com",
+      "aa2000gpt-es.com",
+      "aa2000gpt-pt.live",
+      "aa2000gpt.pro"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*gpt[^.]*\\."
+  },
+  {
+    "pattern": "rewards",
+    "domains": 305,
     "tranco_protected_matches": 0,
     "examples": [
       "accesss-rewards.com",
@@ -1274,29 +1287,16 @@
     "suggested_regex": "(^|\\.)[^.]*rewards[^.]*\\."
   },
   {
-    "pattern": "home",
-    "domains": 304,
-    "tranco_protected_matches": 14,
-    "examples": [
-      "0398home.com",
-      "0934home.com",
-      "0937home.com",
-      "167home.com",
-      "1litteno.home-walil1.jp"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*home[^.]*\\."
-  },
-  {
-    "pattern": "gpt",
-    "domains": 300,
+    "pattern": "system",
+    "domains": 297,
     "tranco_protected_matches": 0,
     "examples": [
-      "15215036882.gpt138.xyz",
-      "191126-mytrix-halo-gpt.geekever.com",
-      "aa2000gpt-es.com",
-      "aa2000gpt-pt.live",
-      "aa2000gpt.pro"
+      "32facebook-safety-verification-system-team-portal.ph",
+      "account-security-system.icu",
+      "account-system80238.blog",
+      "afrifundcapital-x-system.com",
+      "agency-system-gateway.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*gpt[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*system[^.]*\\."
   }
 ]
