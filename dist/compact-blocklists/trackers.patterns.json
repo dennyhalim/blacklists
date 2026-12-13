@@ -41,7 +41,7 @@
   {
     "pattern": "metrics",
     "domains": 1433,
-    "tranco_protected_matches": 736,
+    "tranco_protected_matches": 734,
     "examples": [
       "aa-metrics.aircard.jp",
       "aa-metrics.airpayment.jp",
@@ -80,7 +80,7 @@
   {
     "pattern": "stats",
     "domains": 914,
-    "tranco_protected_matches": 163,
+    "tranco_protected_matches": 164,
     "examples": [
       "0stats.com",
       "4stats.de",
@@ -93,7 +93,7 @@
   {
     "pattern": "analytics",
     "domains": 857,
-    "tranco_protected_matches": 304,
+    "tranco_protected_matches": 306,
     "examples": [
       "a8c-analytics.js",
       "access-analytics.js",
@@ -132,7 +132,7 @@
   {
     "pattern": "data",
     "domains": 574,
-    "tranco_protected_matches": 349,
+    "tranco_protected_matches": 346,
     "examples": [
       "analytics-data-collector.js",
       "analytics-data-collector.min.js",
@@ -184,7 +184,7 @@
   {
     "pattern": "utiq",
     "domains": 384,
-    "tranco_protected_matches": 225,
+    "tranco_protected_matches": 226,
     "examples": [
       "utiq-test.utest1.work",
       "utiq-test.utest3.work",
@@ -261,7 +261,7 @@
   },
   {
     "pattern": "links",
-    "domains": 263,
+    "domains": 262,
     "tranco_protected_matches": 92,
     "examples": [
       "bbanywhere.links.rosieapp.com",
@@ -327,7 +327,7 @@
   {
     "pattern": "test",
     "domains": 198,
-    "tranco_protected_matches": 36,
+    "tranco_protected_matches": 35,
     "examples": [
       "2e718yf5jypb.test.digitalsurge.io",
       "9735476.test.skyscanner.net",
@@ -457,7 +457,7 @@
   {
     "pattern": "adobe",
     "domains": 160,
-    "tranco_protected_matches": 124,
+    "tranco_protected_matches": 125,
     "examples": [
       "account.adobe.com",
       "acds-events.adobe.io",
@@ -496,7 +496,7 @@
   {
     "pattern": "shop",
     "domains": 146,
-    "tranco_protected_matches": 22,
+    "tranco_protected_matches": 23,
     "examples": [
       "a8.arrrt-shop.com",
       "a8.l-co-shop.jp",
@@ -561,7 +561,7 @@
   {
     "pattern": "axp",
     "domains": 124,
-    "tranco_protected_matches": 71,
+    "tranco_protected_matches": 72,
     "examples": [
       "axp.8newsnow.com",
       "axp.abc27.com",
@@ -613,7 +613,7 @@
   {
     "pattern": "response",
     "domains": 114,
-    "tranco_protected_matches": 42,
+    "tranco_protected_matches": 41,
     "examples": [
       "app.payments-response.americanexpress.co.uk",
       "app.response.adobesystemsinc.com",
@@ -704,7 +704,7 @@
   {
     "pattern": "ssl",
     "domains": 105,
-    "tranco_protected_matches": 43,
+    "tranco_protected_matches": 44,
     "examples": [
       "4e4356b68404a5138d2d-33393516977f9ca8dc54af2141da2a28.ssl.cf1.rackcdn.com",
       "a8.ssl.aispr.jp",
@@ -899,7 +899,7 @@
   {
     "pattern": "adebis",
     "domains": 78,
-    "tranco_protected_matches": 15,
+    "tranco_protected_matches": 14,
     "examples": [
       "adebis-52667624.wowma.jp",
       "adebis-bkan.vbest.jp",
@@ -1145,8 +1145,8 @@
   },
   {
     "pattern": "cloud",
-    "domains": 60,
-    "tranco_protected_matches": 29,
+    "domains": 61,
+    "tranco_protected_matches": 30,
     "examples": [
       "a8.01cloud.jp",
       "a8cv.cloud-wi-fi.jp",
@@ -1274,19 +1274,6 @@
     "suggested_regex": "(^|\\.)[^.]*dyson[^.]*\\."
   },
   {
-    "pattern": "total",
-    "domains": 56,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "adminspace.carte-gr.total.fr",
-      "af.total-marriage.com",
-      "appinfosoryz.carte-gr.total.fr",
-      "appsecurezomation.carte-gr.total.fr",
-      "art.carte-gr.total.fr"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
-  },
-  {
     "pattern": "carte",
     "domains": 56,
     "tranco_protected_matches": 1,
@@ -1298,5 +1285,18 @@
       "auth.carte-gr.total.fr"
     ],
     "suggested_regex": "(^|\\.)[^.]*carte[^.]*\\."
+  },
+  {
+    "pattern": "total",
+    "domains": 56,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "adminspace.carte-gr.total.fr",
+      "af.total-marriage.com",
+      "appinfosoryz.carte-gr.total.fr",
+      "appsecurezomation.carte-gr.total.fr",
+      "art.carte-gr.total.fr"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
   }
 ]
