@@ -1,7 +1,7 @@
 [
   {
     "pattern": "porn",
-    "domains": 2067,
+    "domains": 2070,
     "tranco_protected_matches": 103,
     "examples": [
       "069porn.com",
@@ -14,8 +14,8 @@
   },
   {
     "pattern": "sex",
-    "domains": 1476,
-    "tranco_protected_matches": 59,
+    "domains": 1481,
+    "tranco_protected_matches": 60,
     "examples": [
       "021sex.net",
       "03sex.co.il",
@@ -40,7 +40,7 @@
   },
   {
     "pattern": "porno",
-    "domains": 1260,
+    "domains": 1256,
     "tranco_protected_matches": 35,
     "examples": [
       "03porno.com",
@@ -53,14 +53,14 @@
   },
   {
     "pattern": "xxx",
-    "domains": 1143,
-    "tranco_protected_matches": 62,
+    "domains": 1145,
+    "tranco_protected_matches": 61,
     "examples": [
       "0.xxx-cdn.com",
       "003xxx.com",
       "037xxx.site",
       "0xxx-ws.zproxy.org",
-      "0xxx.st"
+      "0xxx.site"
     ],
     "suggested_regex": "(^|\\.)[^.]*xxx[^.]*\\."
   },
@@ -92,7 +92,7 @@
   },
   {
     "pattern": "tube",
-    "domains": 687,
+    "domains": 691,
     "tranco_protected_matches": 55,
     "examples": [
       "001tube8.com",
@@ -118,7 +118,7 @@
   },
   {
     "pattern": "video",
-    "domains": 467,
+    "domains": 466,
     "tranco_protected_matches": 55,
     "examples": [
       "100video.com.br",
@@ -144,7 +144,7 @@
   },
   {
     "pattern": "escort",
-    "domains": 401,
+    "domains": 399,
     "tranco_protected_matches": 5,
     "examples": [
       "141sex-escort.com",
@@ -157,14 +157,14 @@
   },
   {
     "pattern": "xvideos",
-    "domains": 386,
+    "domains": 387,
     "tranco_protected_matches": 96,
     "examples": [
       "00xvideos.com",
+      "00xvideos.net",
       "18-carne-anal.xvideos-brazzers.ru",
       "18-xvideos.com",
-      "1xvideos.net",
-      "1xvideos.ru"
+      "1xvideos.net"
     ],
     "suggested_regex": "(^|\\.)[^.]*xvideos[^.]*\\."
   },
@@ -183,7 +183,7 @@
   },
   {
     "pattern": "gay",
-    "domains": 320,
+    "domains": 319,
     "tranco_protected_matches": 53,
     "examples": [
       "18gay.click",
@@ -196,7 +196,7 @@
   },
   {
     "pattern": "hentai",
-    "domains": 314,
+    "domains": 313,
     "tranco_protected_matches": 30,
     "examples": [
       "101hentai.com",
@@ -235,7 +235,7 @@
   },
   {
     "pattern": "live",
-    "domains": 273,
+    "domains": 274,
     "tranco_protected_matches": 37,
     "examples": [
       "17live.club",
@@ -299,6 +299,19 @@
     "suggested_regex": "(^|\\.)[^.]*cam[^.]*\\."
   },
   {
+    "pattern": "hot",
+    "domains": 232,
+    "tranco_protected_matches": 12,
+    "examples": [
+      "1.hot-dances.com",
+      "adult-hot-games.life",
+      "adult-hot-girls.com",
+      "adult-hot-sex.com",
+      "adult-hot-tube.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*hot[^.]*\\."
+  },
+  {
     "pattern": "bongacams",
     "domains": 232,
     "tranco_protected_matches": 44,
@@ -310,19 +323,6 @@
       "ar.bongacams11.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*bongacams[^.]*\\."
-  },
-  {
-    "pattern": "hot",
-    "domains": 231,
-    "tranco_protected_matches": 12,
-    "examples": [
-      "1.hot-dances.com",
-      "adult-hot-games.life",
-      "adult-hot-girls.com",
-      "adult-hot-sex.com",
-      "adult-hot-tube.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*hot[^.]*\\."
   },
   {
     "pattern": "jav",
@@ -417,7 +417,7 @@
   },
   {
     "pattern": "telefonsex",
-    "domains": 163,
+    "domains": 164,
     "tranco_protected_matches": 0,
     "examples": [
       "0900-telefonsex-girls.de",
@@ -520,19 +520,6 @@
     "suggested_regex": "(^|\\.)[^.]*cams[^.]*\\."
   },
   {
-    "pattern": "escorts",
-    "domains": 148,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "007-kent-escorts.com",
-      "100escorts.co.uk",
-      "121-essex-escorts.com",
-      "1300escorts.net.au",
-      "1escorts.club"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*escorts[^.]*\\."
-  },
-  {
     "pattern": "chat",
     "domains": 148,
     "tranco_protected_matches": 18,
@@ -544,6 +531,19 @@
       "adult-video-chat.cam"
     ],
     "suggested_regex": "(^|\\.)[^.]*chat[^.]*\\."
+  },
+  {
+    "pattern": "escorts",
+    "domains": 147,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "007-kent-escorts.com",
+      "100escorts.co.uk",
+      "121-essex-escorts.com",
+      "1300escorts.net.au",
+      "1escorts.club"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*escorts[^.]*\\."
   },
   {
     "pattern": "zproxy",
@@ -625,7 +625,7 @@
   },
   {
     "pattern": "pornvideos",
-    "domains": 124,
+    "domains": 125,
     "tranco_protected_matches": 0,
     "examples": [
       "18pornvideos.net",
@@ -663,8 +663,21 @@
     "suggested_regex": "(^|\\.)[^.]*bdsm[^.]*\\."
   },
   {
+    "pattern": "fetish",
+    "domains": 121,
+    "tranco_protected_matches": 3,
+    "examples": [
+      "105fetish.cl",
+      "adult-bondage-fetish.com",
+      "allover30-mature-fetish.com",
+      "best-of-fetish.com",
+      "chat-fetish.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*fetish[^.]*\\."
+  },
+  {
     "pattern": "nude",
-    "domains": 122,
+    "domains": 121,
     "tranco_protected_matches": 3,
     "examples": [
       "2001nude.com",
@@ -687,19 +700,6 @@
       "dss-live-109-71-162-20.dditscdn.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*dditscdn[^.]*\\."
-  },
-  {
-    "pattern": "fetish",
-    "domains": 120,
-    "tranco_protected_matches": 3,
-    "examples": [
-      "105fetish.cl",
-      "adult-bondage-fetish.com",
-      "allover30-mature-fetish.com",
-      "best-of-fetish.com",
-      "chat-fetish.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*fetish[^.]*\\."
   },
   {
     "pattern": "club",
@@ -924,7 +924,7 @@
   },
   {
     "pattern": "young",
-    "domains": 100,
+    "domains": 101,
     "tranco_protected_matches": 0,
     "examples": [
       "18-young-porn.com",
@@ -975,21 +975,8 @@
     "suggested_regex": "(^|\\.)[^.]*amateur[^.]*\\."
   },
   {
-    "pattern": "beeg",
-    "domains": 96,
-    "tranco_protected_matches": 8,
-    "examples": [
-      "2beeg.me",
-      "2beeg.mobi",
-      "2beeg.net",
-      "bb.beeg.porn",
-      "beeg-com.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*beeg[^.]*\\."
-  },
-  {
     "pattern": "beauty",
-    "domains": 96,
+    "domains": 98,
     "tranco_protected_matches": 0,
     "examples": [
       "adele-beauty.com",
@@ -999,6 +986,45 @@
       "angel-beauty-eye.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*beauty[^.]*\\."
+  },
+  {
+    "pattern": "shemale",
+    "domains": 96,
+    "tranco_protected_matches": 26,
+    "examples": [
+      "10shemale.com",
+      "1shemale.com",
+      "all-shemale-video.com",
+      "amateur-shemale-porn.com",
+      "ar.shemale.movie"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*shemale[^.]*\\."
+  },
+  {
+    "pattern": "vids",
+    "domains": 96,
+    "tranco_protected_matches": 46,
+    "examples": [
+      "11vids.com",
+      "12vids.com",
+      "3vids.com",
+      "6vids.com",
+      "9vids.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vids[^.]*\\."
+  },
+  {
+    "pattern": "beeg",
+    "domains": 96,
+    "tranco_protected_matches": 7,
+    "examples": [
+      "2beeg.me",
+      "2beeg.mobi",
+      "2beeg.net",
+      "bb.beeg.porn",
+      "beeg-com.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*beeg[^.]*\\."
   },
   {
     "pattern": "viet",
@@ -1014,30 +1040,17 @@
     "suggested_regex": "(^|\\.)[^.]*viet[^.]*\\."
   },
   {
-    "pattern": "shemale",
+    "pattern": "sexshop",
     "domains": 95,
-    "tranco_protected_matches": 26,
+    "tranco_protected_matches": 1,
     "examples": [
-      "10shemale.com",
-      "1shemale.com",
-      "all-shemale-video.com",
-      "amateur-shemale-porn.com",
-      "ar.shemale.movie"
+      "112sexshop.com",
+      "9ofdw9.caballito-sexshop.com",
+      "bdsm-sexshop.cz",
+      "caballito-sexshop.com",
+      "cake-sexshop.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*shemale[^.]*\\."
-  },
-  {
-    "pattern": "vids",
-    "domains": 95,
-    "tranco_protected_matches": 46,
-    "examples": [
-      "11vids.com",
-      "12vids.com",
-      "3vids.com",
-      "6vids.com",
-      "9vids.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vids[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*sexshop[^.]*\\."
   },
   {
     "pattern": "sextracker",
@@ -1092,17 +1105,17 @@
     "suggested_regex": "(^|\\.)[^.]*hdsex[^.]*\\."
   },
   {
-    "pattern": "sexshop",
-    "domains": 94,
-    "tranco_protected_matches": 1,
+    "pattern": "webcams",
+    "domains": 93,
+    "tranco_protected_matches": 0,
     "examples": [
-      "9ofdw9.caballito-sexshop.com",
-      "bdsm-sexshop.cz",
-      "caballito-sexshop.com",
-      "cake-sexshop.com",
-      "extasia-sexshop.com"
+      "00webcams.com",
+      "1on1-webcams.com",
+      "300webcams.com",
+      "321webcams.com",
+      "69-webcams.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*sexshop[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*webcams[^.]*\\."
   },
   {
     "pattern": "vlxx",
@@ -1116,19 +1129,6 @@
       "vlxx-vip.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*vlxx[^.]*\\."
-  },
-  {
-    "pattern": "webcams",
-    "domains": 92,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "00webcams.com",
-      "1on1-webcams.com",
-      "300webcams.com",
-      "321webcams.com",
-      "69-webcams.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*webcams[^.]*\\."
   },
   {
     "pattern": "chaturbate",
@@ -1196,19 +1196,6 @@
     "suggested_regex": "(^|\\.)[^.]*angelfire[^.]*\\."
   },
   {
-    "pattern": "rule",
-    "domains": 88,
-    "tranco_protected_matches": 29,
-    "examples": [
-      "ams05-prem.rule34video.com",
-      "api-cdn.rule34.xxx",
-      "api.rule34.xxx",
-      "app.rule34.dev",
-      "img.rule34.xxx"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*rule[^.]*\\."
-  },
-  {
     "pattern": "desi",
     "domains": 88,
     "tranco_protected_matches": 4,
@@ -1220,6 +1207,19 @@
       "desi-college-girls.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*desi[^.]*\\."
+  },
+  {
+    "pattern": "rule",
+    "domains": 87,
+    "tranco_protected_matches": 29,
+    "examples": [
+      "ams05-prem.rule34video.com",
+      "api-cdn.rule34.xxx",
+      "api.rule34.xxx",
+      "app.rule34.dev",
+      "img.rule34.xxx"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*rule[^.]*\\."
   },
   {
     "pattern": "the",
@@ -1287,16 +1287,16 @@
     "suggested_regex": "(^|\\.)[^.]*xvideo[^.]*\\."
   },
   {
-    "pattern": "prostitutki",
+    "pattern": "hub",
     "domains": 81,
-    "tranco_protected_matches": 0,
+    "tranco_protected_matches": 6,
     "examples": [
-      "blog.prostitutki-nn.su",
-      "prostitutki--chelyabinsk.com",
-      "prostitutki-24.love",
-      "prostitutki-altemevsk-sexplanet.com",
-      "prostitutki-anzhero-sudzhensk-sexplanet.com"
+      "34-hub.com",
+      "66hub.com",
+      "91aiduanju-hub.com",
+      "aichengrenju-hub.com",
+      "aimanju-hub.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*prostitutki[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*hub[^.]*\\."
   }
 ]
