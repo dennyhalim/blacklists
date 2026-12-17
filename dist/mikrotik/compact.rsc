@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, etcompromised, alienvault, threatviewc2, censys
-# Entries: 8529
+# Entries: 8527
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-compact" and comment="bl.dennyhalim.com"]
@@ -394,7 +394,6 @@ add list="dhbl-compact" address="27.43.178.112" timeout=3d comment="bl.dennyhali
 add list="dhbl-compact" address="27.47.116.249" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="27.50.63.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="27.54.123.198" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="27.71.16.98" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="27.72.31.67" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="27.78.74.10" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="27.78.126.9" timeout=3d comment="bl.dennyhalim.com"
@@ -1208,6 +1207,7 @@ add list="dhbl-compact" address="45.14.165.169" timeout=3d comment="bl.dennyhali
 add list="dhbl-compact" address="45.15.21.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.17.39.120" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.39.84.149" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-compact" address="45.41.104.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.42.80.0/20" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.43.63.207" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="45.55.189.219" timeout=3d comment="bl.dennyhalim.com"
@@ -2495,12 +2495,10 @@ add list="dhbl-compact" address="102.135.110.0/24" timeout=3d comment="bl.dennyh
 add list="dhbl-compact" address="102.140.97.134" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.192.0.0/13" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.200.13.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="102.200.24.0/21" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-compact" address="102.200.28.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.200.32.0/19" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.200.64.0/19" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="102.200.96.0/21" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="102.200.104.0/22" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-compact" address="102.200.124.0/23" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-compact" address="102.200.96.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.200.212.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.203.20.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-compact" address="102.203.24.0/21" timeout=3d comment="bl.dennyhalim.com"
