@@ -15,7 +15,7 @@
   {
     "pattern": "smetrics",
     "domains": 2943,
-    "tranco_protected_matches": 939,
+    "tranco_protected_matches": 941,
     "examples": [
       "a.smetrics.sovereign.com",
       "al-smetrics.vizio.com",
@@ -41,7 +41,7 @@
   {
     "pattern": "metrics",
     "domains": 1433,
-    "tranco_protected_matches": 732,
+    "tranco_protected_matches": 734,
     "examples": [
       "aa-metrics.aircard.jp",
       "aa-metrics.airpayment.jp",
@@ -67,7 +67,7 @@
   {
     "pattern": "app",
     "domains": 951,
-    "tranco_protected_matches": 251,
+    "tranco_protected_matches": 250,
     "examples": [
       "105app.com",
       "21udflra4wd.app-dev.cainthus.com",
@@ -93,7 +93,7 @@
   {
     "pattern": "analytics",
     "domains": 858,
-    "tranco_protected_matches": 304,
+    "tranco_protected_matches": 303,
     "examples": [
       "a8c-analytics.js",
       "access-analytics.js",
@@ -197,7 +197,7 @@
   {
     "pattern": "trk",
     "domains": 374,
-    "tranco_protected_matches": 86,
+    "tranco_protected_matches": 87,
     "examples": [
       "2trk.info",
       "914trk.com",
@@ -665,7 +665,7 @@
   {
     "pattern": "plausible",
     "domains": 109,
-    "tranco_protected_matches": 7,
+    "tranco_protected_matches": 6,
     "examples": [
       "analytics.plausible.js",
       "fgn-plausible.serverable.com",
@@ -1157,6 +1157,19 @@
     "suggested_regex": "(^|\\.)[^.]*cloud[^.]*\\."
   },
   {
+    "pattern": "insights",
+    "domains": 60,
+    "tranco_protected_matches": 17,
+    "examples": [
+      "entail-insights.com",
+      "fastly-insights.com",
+      "g2insights-cdn.azureedge.net",
+      "g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net",
+      "gdm-user-insights.js"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*insights[^.]*\\."
+  },
+  {
     "pattern": "nifr",
     "domains": 60,
     "tranco_protected_matches": 0,
@@ -1181,19 +1194,6 @@
       "archived.learn.eloqua.extrahop.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*learn[^.]*\\."
-  },
-  {
-    "pattern": "insights",
-    "domains": 59,
-    "tranco_protected_matches": 17,
-    "examples": [
-      "entail-insights.com",
-      "fastly-insights.com",
-      "g2insights-cdn.azureedge.net",
-      "g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net",
-      "gdm-user-insights.js"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*insights[^.]*\\."
   },
   {
     "pattern": "forms",
@@ -1274,19 +1274,6 @@
     "suggested_regex": "(^|\\.)[^.]*dyson[^.]*\\."
   },
   {
-    "pattern": "total",
-    "domains": 56,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "adminspace.carte-gr.total.fr",
-      "af.total-marriage.com",
-      "appinfosoryz.carte-gr.total.fr",
-      "appsecurezomation.carte-gr.total.fr",
-      "art.carte-gr.total.fr"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
-  },
-  {
     "pattern": "carte",
     "domains": 56,
     "tranco_protected_matches": 1,
@@ -1298,5 +1285,18 @@
       "auth.carte-gr.total.fr"
     ],
     "suggested_regex": "(^|\\.)[^.]*carte[^.]*\\."
+  },
+  {
+    "pattern": "total",
+    "domains": 56,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "adminspace.carte-gr.total.fr",
+      "af.total-marriage.com",
+      "appinfosoryz.carte-gr.total.fr",
+      "appsecurezomation.carte-gr.total.fr",
+      "art.carte-gr.total.fr"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
   }
 ]

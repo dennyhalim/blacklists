@@ -14,7 +14,7 @@
 /ip dns static add regexp="(^|\\.)(siteimproveanalytics\.io|mmstat\.com|evs\.sgmt\.loom\.com|px\.mountain\.com|metrics\-logger\.spot\.im)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(smetrics\.walgreens\.com|api\.iterable\.com|obs\.sd4823\.spglobal\.com|awstrack\.me|chartbeat\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(pipedream\.wistia\.com|rs6\.net|akstat\.io|hs\-analytics\.net|confiant\-integrations\.net)$" type=NXDOMAIN comment="trackers"
-/ip dns static add regexp="(^|\\.)(trkweb\.clinch\.co|analytics\-fe\.digital\-cloud\-prem\.medallia\.eu|histats\.com|linksynergy\.com|trk\.bc\.shutterfly\.com)$" type=NXDOMAIN comment="trackers"
+/ip dns static add regexp="(^|\\.)(trkweb\.clinch\.co|analytics\-fe\.digital\-cloud\-prem\.medallia\.eu|histats\.com|trk\.bc\.shutterfly\.com|linksynergy\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(track\.mailerlite\.com|trkn\.us|click\.e\.progressive\.com|tns\-counter\.ru|sdk\.51\.la)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(marketo\.com|analytics\.org\.coveo\.com|analytics\.bitrix\.info|zion\-telemetry\.api\.cnn\.io|catfront\.dianping\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(at\-o\.net|kameleoon\.eu|dotmetrics\.net|tracking\.hyros\.com|p7cloud\.net)$" type=NXDOMAIN comment="trackers"
