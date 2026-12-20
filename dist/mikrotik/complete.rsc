@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, level2, etcompromised, alienvault, threatviewc2, censys, tif, graphicline
-# Entries: 50475
+# Entries: 50476
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-complete" and comment="bl.dennyhalim.com"]
@@ -46839,6 +46839,7 @@ add list="dhbl-complete" address="204.8.96.104" timeout=3d comment="bl.dennyhali
 add list="dhbl-complete" address="204.8.96.165" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="204.8.96.171" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="204.8.96.185" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="204.8.237.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="204.9.204.181" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="204.12.155.99" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="204.12.217.210" timeout=3d comment="bl.dennyhalim.com"
