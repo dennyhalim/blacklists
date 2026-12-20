@@ -1,6 +1,6 @@
 # RouterOS DNS static NXDOMAIN rules
 /ip dns static add regexp="(^|\\.)(analytics\.google\.com|www\-google\-analytics\.l\.google\.com|analytics\.pointdrive\.linkedin\.com|doubleclick\.net|trk\.pinterest\.com)$" type=NXDOMAIN comment="trackers"
-/ip dns static add regexp="(^|\\.)(analytics\.pinterest\.com|metrics\.icloud\.com|analytics\.tiktok\.com|analytics\.yahoo\.com|mcs\-va\.tiktokv\.com)$" type=NXDOMAIN comment="trackers"
+/ip dns static add regexp="(^|\\.)(analytics\.pinterest\.com|analytics\.tiktok\.com|metrics\.icloud\.com|analytics\.yahoo\.com|mcs\-va\.tiktokv\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(stats\.wordpress\.com|rum\.aliyuncs\.com|session\.bugsnag\.kindle\.amazon\.dev|tsa\.webex\.com|tsa\-f\.webex\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(analytics\.mobile\.yandex\.net|metrics\.cnn\.com|crashlytics\.com|google\-analytics\.com|api\.amplitude\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(api\.lab\.amplitude\.com|track\-na2\.hubspot\.com|tracking\.miui\.com|t\.appsflyer\.com|cloudflareinsights\.com)$" type=NXDOMAIN comment="trackers"
