@@ -16,6 +16,6 @@
 /ip dns static add regexp="(^|\\.)(pipedream\.wistia\.com|rs6\.net|akstat\.io|hs\-analytics\.net|confiant\-integrations\.net)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(trkweb\.clinch\.co|trk\.bc\.shutterfly\.com|analytics\-fe\.digital\-cloud\-prem\.medallia\.eu|histats\.com|linksynergy\.com)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(track\.mailerlite\.com|trkn\.us|tns\-counter\.ru|click\.e\.progressive\.com|sdk\.51\.la)$" type=NXDOMAIN comment="trackers"
-/ip dns static add regexp="(^|\\.)(marketo\.com|analytics\.org\.coveo\.com|analytics\.bitrix\.info|zion\-telemetry\.api\.cnn\.io|catfront\.dianping\.com)$" type=NXDOMAIN comment="trackers"
+/ip dns static add regexp="(^|\\.)(marketo\.com|analytics\.org\.coveo\.com|analytics\.bitrix\.info|catfront\.dianping\.com|zion\-telemetry\.api\.cnn\.io)$" type=NXDOMAIN comment="trackers"
 /ip dns static add regexp="(^|\\.)(at\-o\.net|kameleoon\.eu|dotmetrics\.net|tracking\.hyros\.com|metrics\.api\.drift\.com)$" type=NXDOMAIN comment="trackers"
-/ip dns static add regexp="(^|\\.)(p7cloud\.net|de17a\.com|counter\.yadro\.ru|cdn\.heapanalytics\.com|email\-link\.adtidy\.org)$" type=NXDOMAIN comment="trackers"
+/ip dns static add regexp="(^|\\.)(de17a\.com|p7cloud\.net|cdn\.heapanalytics\.com|counter\.yadro\.ru|email\-link\.adtidy\.org)$" type=NXDOMAIN comment="trackers"

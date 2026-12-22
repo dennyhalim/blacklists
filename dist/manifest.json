@@ -1,7 +1,7 @@
 {
   "domain": {
     "dnsmasq_nftset_targets": "4#inet#filter#domain_blocklist_v4,6#inet#filter#domain_blocklist_v6",
-    "generated_at": "2026-12-22 16:32:58 UTC",
+    "generated_at": "2026-12-22 22:49:54 UTC",
     "lists": {
       "gambling": {
         "config": {
@@ -32,7 +32,7 @@
           ],
           "merge_subdomains": 4
         },
-        "domains": 357709,
+        "domains": 357710,
         "files": {
           "adblock": "dist/adblock/nsfw.txt",
           "dnsmasq": "dist/dnsmasq/nsfw.conf",
@@ -52,7 +52,7 @@
           ],
           "merge_subdomains": 4
         },
-        "domains": 118825,
+        "domains": 118821,
         "files": {
           "adblock": "dist/adblock/phishing.txt",
           "dnsmasq": "dist/dnsmasq/phishing.conf",
@@ -92,7 +92,7 @@
           ],
           "merge_subdomains": 4
         },
-        "domains": 602274,
+        "domains": 602279,
         "files": {
           "adblock": "dist/adblock/threat.txt",
           "dnsmasq": "dist/dnsmasq/threat.conf",
@@ -211,7 +211,7 @@
       ]
     },
     "c2": {
-      "entries": 75743,
+      "entries": 75806,
       "files": {
         "bat": [
           "dist/windows/c2.bat"
@@ -292,7 +292,7 @@
       ]
     },
     "combined4server": {
-      "entries": 200131,
+      "entries": 200208,
       "files": {
         "bat": [
           "dist/windows/combined4server.bat"
@@ -419,7 +419,7 @@
       ]
     },
     "goliath": {
-      "entries": 245095,
+      "entries": 245833,
       "files": {
         "bat": [
           "dist/windows/goliath.bat"

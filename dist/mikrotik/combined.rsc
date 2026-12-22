@@ -12253,7 +12253,7 @@ add list="dhbl-combined" address="102.200.13.0/24" timeout=3d comment="bl.dennyh
 add list="dhbl-combined" address="102.200.28.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.32.0/19" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.64.0/20" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-combined" address="102.200.80.0/21" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-combined" address="102.200.80.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.212.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.203.20.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.203.24.0/21" timeout=3d comment="bl.dennyhalim.com"
