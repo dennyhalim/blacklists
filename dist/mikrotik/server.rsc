@@ -1,5 +1,5 @@
 # Generated from: etblock, dshield30, abuseipdbbig, threatviewc2, censys, feodo
-# Entries: 2227
+# Entries: 2226
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-server" and comment="bl.dennyhalim.com"]
@@ -117,7 +117,6 @@ add list="dhbl-server" address="31.148.20.0/24" timeout=3d comment="bl.dennyhali
 add list="dhbl-server" address="31.171.130.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="31.217.252.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="31.222.236.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-server" address="34.1.255.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="34.204.119.63" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="35.203.210.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="35.210.63.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -313,6 +312,7 @@ add list="dhbl-server" address="47.79.13.0/24" timeout=3d comment="bl.dennyhalim
 add list="dhbl-server" address="47.82.11.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="47.86.184.71" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="47.95.201.24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-server" address="47.99.93.43" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="47.101.51.235" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="47.105.36.109" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="47.108.227.122" timeout=3d comment="bl.dennyhalim.com"
@@ -337,6 +337,7 @@ add list="dhbl-server" address="57.14.0.0/15" timeout=3d comment="bl.dennyhalim.
 add list="dhbl-server" address="57.37.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="58.2.0.0/17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="58.59.233.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-server" address="58.65.210.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="58.87.89.59" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="58.147.0.0/17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="58.212.237.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -346,7 +347,6 @@ add list="dhbl-server" address="59.103.119.0/24" timeout=3d comment="bl.dennyhal
 add list="dhbl-server" address="59.153.204.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="59.155.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="60.200.0.0/16" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-server" address="60.205.126.246" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="60.233.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="61.9.8.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="61.11.224.0/19" timeout=3d comment="bl.dennyhalim.com"
@@ -1120,7 +1120,6 @@ add list="dhbl-server" address="154.12.28.138" timeout=3d comment="bl.dennyhalim
 add list="dhbl-server" address="154.12.86.154" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="154.16.44.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="154.23.189.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-server" address="154.37.218.73" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="154.38.114.115" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="154.39.242.148" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="154.39.242.153" timeout=3d comment="bl.dennyhalim.com"
