@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, level2, etcompromised, alienvault, threatviewc2, censys
-# Entries: 25707
+# Entries: 25708
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-combined" and comment="bl.dennyhalim.com"]
@@ -4068,6 +4068,7 @@ add list="dhbl-combined" address="38.180.215.20" timeout=3d comment="bl.dennyhal
 add list="dhbl-combined" address="38.183.6.86" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="38.187.148.226" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="38.190.26.45" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-combined" address="38.190.196.55" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="38.191.71.70" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="38.194.230.10" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="38.211.26.208" timeout=3d comment="bl.dennyhalim.com"
@@ -10429,8 +10430,8 @@ add list="dhbl-combined" address="102.192.0.0/13" timeout=3d comment="bl.dennyha
 add list="dhbl-combined" address="102.200.13.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.28.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.32.0/19" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-combined" address="102.200.64.0/20" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-combined" address="102.200.80.0/22" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-combined" address="102.200.64.0/21" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-combined" address="102.200.72.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.200.212.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.203.20.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-combined" address="102.203.24.0/21" timeout=3d comment="bl.dennyhalim.com"
