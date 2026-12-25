@@ -1,5 +1,5 @@
 # Generated from: etblock, dshield30, abuseipdbbig, threatviewc2, censys, feodo
-# Entries: 2248
+# Entries: 2250
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-server" and comment="bl.dennyhalim.com"]
@@ -1187,6 +1187,7 @@ add list="dhbl-server" address="158.173.51.0/24" timeout=3d comment="bl.dennyhal
 add list="dhbl-server" address="158.173.67.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="158.173.74.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="158.173.77.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-server" address="158.173.79.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="158.173.241.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="158.249.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="158.255.72.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -1299,6 +1300,7 @@ add list="dhbl-server" address="170.150.156.0/23" timeout=3d comment="bl.dennyha
 add list="dhbl-server" address="170.179.0.0/16" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="170.247.220.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="171.26.0.0/16" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-server" address="171.105.200.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="172.94.0.0/17" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="172.98.32.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="172.105.147.0/24" timeout=3d comment="bl.dennyhalim.com"
