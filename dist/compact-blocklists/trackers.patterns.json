@@ -131,14 +131,14 @@
   },
   {
     "pattern": "data",
-    "domains": 574,
-    "tranco_protected_matches": 343,
+    "domains": 575,
+    "tranco_protected_matches": 344,
     "examples": [
       "analytics-data-collector.js",
       "analytics-data-collector.min.js",
       "analytics.data.lloydsbankinggroup.com",
       "analytics.data.visenze.com",
-      "atom-data.io"
+      "api.data.pt.mcclatchy.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*data[^.]*\\."
   },
@@ -300,8 +300,8 @@
   },
   {
     "pattern": "api",
-    "domains": 236,
-    "tranco_protected_matches": 159,
+    "domains": 240,
+    "tranco_protected_matches": 161,
     "examples": [
       "a-api.skz.dev",
       "a1.api.bbc.co.uk",
@@ -469,7 +469,7 @@
   },
   {
     "pattern": "tracker",
-    "domains": 160,
+    "domains": 161,
     "tranco_protected_matches": 50,
     "examples": [
       "ad-tracker-api.luizalabs.com",
@@ -573,7 +573,7 @@
   },
   {
     "pattern": "log",
-    "domains": 119,
+    "domains": 120,
     "tranco_protected_matches": 71,
     "examples": [
       "24log.com",
@@ -1027,6 +1027,19 @@
     "suggested_regex": "(^|\\.)[^.]*vodafone[^.]*\\."
   },
   {
+    "pattern": "tag",
+    "domains": 70,
+    "tranco_protected_matches": 28,
+    "examples": [
+      "360tag.net",
+      "a8tag.emprorm.com",
+      "a8tag.suplinx.com",
+      "aim-tag.hcn.health",
+      "angular-tag.js"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*tag[^.]*\\."
+  },
+  {
     "pattern": "sony",
     "domains": 70,
     "tranco_protected_matches": 17,
@@ -1038,19 +1051,6 @@
       "metrics.helpguide.sony.net"
     ],
     "suggested_regex": "(^|\\.)[^.]*sony[^.]*\\."
-  },
-  {
-    "pattern": "tag",
-    "domains": 69,
-    "tranco_protected_matches": 27,
-    "examples": [
-      "360tag.net",
-      "a8tag.emprorm.com",
-      "a8tag.suplinx.com",
-      "aim-tag.hcn.health",
-      "angular-tag.js"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*tag[^.]*\\."
   },
   {
     "pattern": "openapp",
