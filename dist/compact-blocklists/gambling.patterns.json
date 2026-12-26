@@ -14,7 +14,7 @@
   },
   {
     "pattern": "bet",
-    "domains": 3506,
+    "domains": 3509,
     "tranco_protected_matches": 28,
     "examples": [
       "0000bet-bd.com",
@@ -131,7 +131,7 @@
   },
   {
     "pattern": "play",
-    "domains": 460,
+    "domains": 461,
     "tranco_protected_matches": 1,
     "examples": [
       "12play-casino.net",
@@ -884,6 +884,19 @@
     "suggested_regex": "(^|\\.)[^.]*winner[^.]*\\."
   },
   {
+    "pattern": "api",
+    "domains": 79,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "api-client.okvipworldcup.com",
+      "api-ugaming.com",
+      "api-v2.zbet.tv",
+      "api.123bhh.com",
+      "api.33beta.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*api[^.]*\\."
+  },
+  {
     "pattern": "aus",
     "domains": 79,
     "tranco_protected_matches": 0,
@@ -908,19 +921,6 @@
       "luck-access-win.fun"
     ],
     "suggested_regex": "(^|\\.)[^.]*access[^.]*\\."
-  },
-  {
-    "pattern": "api",
-    "domains": 77,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "api-client.okvipworldcup.com",
-      "api-ugaming.com",
-      "api-v2.zbet.tv",
-      "api.123bhh.com",
-      "api.33beta.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*api[^.]*\\."
   },
   {
     "pattern": "icecasino",

@@ -118,7 +118,7 @@
   },
   {
     "pattern": "ads",
-    "domains": 3854,
+    "domains": 3846,
     "tranco_protected_matches": 1349,
     "examples": [
       "1-1ads.com",
@@ -196,7 +196,7 @@
   },
   {
     "pattern": "app",
-    "domains": 2294,
+    "domains": 2292,
     "tranco_protected_matches": 570,
     "examples": [
       "001app.com",
@@ -209,7 +209,7 @@
   },
   {
     "pattern": "api",
-    "domains": 2271,
+    "domains": 2270,
     "tranco_protected_matches": 1339,
     "examples": [
       "101api.info",
@@ -508,7 +508,7 @@
   },
   {
     "pattern": "xml",
-    "domains": 795,
+    "domains": 791,
     "tranco_protected_matches": 8,
     "examples": [
       "feed-xml.com",
@@ -559,6 +559,19 @@
     "suggested_regex": "(^|\\.)[^.]*aws[^.]*\\."
   },
   {
+    "pattern": "shop",
+    "domains": 672,
+    "tranco_protected_matches": 41,
+    "examples": [
+      "001shop.cz",
+      "0800apo-shop.de",
+      "1-rx-shop.com",
+      "1090818488.floer-shop.de",
+      "1445860488.daniels-shop.de"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*shop[^.]*\\."
+  },
+  {
     "pattern": "prd",
     "domains": 671,
     "tranco_protected_matches": 558,
@@ -570,19 +583,6 @@
       "ab-testing.prd.data.s.joyn.de"
     ],
     "suggested_regex": "(^|\\.)[^.]*prd[^.]*\\."
-  },
-  {
-    "pattern": "shop",
-    "domains": 669,
-    "tranco_protected_matches": 41,
-    "examples": [
-      "001shop.cz",
-      "0800apo-shop.de",
-      "1-rx-shop.com",
-      "1090818488.floer-shop.de",
-      "1445860488.daniels-shop.de"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*shop[^.]*\\."
   },
   {
     "pattern": "france",
@@ -599,7 +599,7 @@
   },
   {
     "pattern": "truly",
-    "domains": 628,
+    "domains": 629,
     "tranco_protected_matches": 0,
     "examples": [
       "truly0-a7.cfd",
@@ -612,14 +612,14 @@
   },
   {
     "pattern": "event",
-    "domains": 597,
+    "domains": 598,
     "tranco_protected_matches": 286,
     "examples": [
+      "102747event3838bilety82929.sbs",
       "adbi-event-gate.app.pixai.art",
       "analytics-event.com",
       "analytics.virtual-event.cmu.ac.th",
-      "analytics.wien-event.at",
-      "api-event-tracking.picpay.com"
+      "analytics.wien-event.at"
     ],
     "suggested_regex": "(^|\\.)[^.]*event[^.]*\\."
   },
@@ -716,7 +716,7 @@
   },
   {
     "pattern": "digital",
-    "domains": 504,
+    "domains": 509,
     "tranco_protected_matches": 58,
     "examples": [
       "0digital1.com",
@@ -767,6 +767,19 @@
     "suggested_regex": "(^|\\.)[^.]*service[^.]*\\."
   },
   {
+    "pattern": "click",
+    "domains": 472,
+    "tranco_protected_matches": 85,
+    "examples": [
+      "1000click.ir",
+      "10click.ir",
+      "1click2deliver.com",
+      "24click.top",
+      "520click.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*click[^.]*\\."
+  },
+  {
     "pattern": "adserver",
     "domains": 471,
     "tranco_protected_matches": 117,
@@ -778,19 +791,6 @@
       "adserver-10.ig.com.br"
     ],
     "suggested_regex": "(^|\\.)[^.]*adserver[^.]*\\."
-  },
-  {
-    "pattern": "click",
-    "domains": 470,
-    "tranco_protected_matches": 85,
-    "examples": [
-      "1000click.ir",
-      "10click.ir",
-      "1click2deliver.com",
-      "24click.top",
-      "520click.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*click[^.]*\\."
   },
   {
     "pattern": "cloud",
@@ -846,7 +846,7 @@
   },
   {
     "pattern": "allegrolokalnie",
-    "domains": 422,
+    "domains": 427,
     "tranco_protected_matches": 0,
     "examples": [
       "allegro.allegrolokalnie-oferty.click",
@@ -910,6 +910,19 @@
     "suggested_regex": "(^|\\.)[^.]*platform[^.]*\\."
   },
   {
+    "pattern": "oferta",
+    "domains": 363,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "8364-oferta.shop",
+      "alebilet.oferta2516.cfd",
+      "alebilet.oferta2839101.help",
+      "alebilet.oferta31.shop",
+      "alebilet.oferta39.shop"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*oferta[^.]*\\."
+  },
+  {
     "pattern": "secure",
     "domains": 361,
     "tranco_protected_matches": 70,
@@ -934,19 +947,6 @@
       "1awun8.close.futureisready.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*close[^.]*\\."
-  },
-  {
-    "pattern": "oferta",
-    "domains": 360,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "8364-oferta.shop",
-      "alebilet.oferta2516.cfd",
-      "alebilet.oferta2839101.help",
-      "alebilet.oferta31.shop",
-      "alebilet.oferta39.shop"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*oferta[^.]*\\."
   },
   {
     "pattern": "futureisready",
@@ -989,7 +989,7 @@
   },
   {
     "pattern": "allegro",
-    "domains": 334,
+    "domains": 338,
     "tranco_protected_matches": 11,
     "examples": [
       "ads.allegro.pl",
