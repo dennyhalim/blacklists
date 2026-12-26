@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, level2, etcompromised, alienvault, threatviewc2, censys, tif, graphicline
-# Entries: 49253
+# Entries: 49257
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-complete" and comment="bl.dennyhalim.com"]
@@ -31806,7 +31806,7 @@ add list="dhbl-complete" address="144.123.77.0/24" timeout=3d comment="bl.dennyh
 add list="dhbl-complete" address="144.123.78.14" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="144.123.153.214" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="144.124.192.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-complete" address="144.124.199.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="144.124.199.177" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="144.124.226.31" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="144.124.230.156" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="144.124.232.239" timeout=3d comment="bl.dennyhalim.com"
@@ -32222,6 +32222,7 @@ add list="dhbl-complete" address="149.88.28.129" timeout=3d comment="bl.dennyhal
 add list="dhbl-complete" address="149.88.72.174" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="149.88.73.109" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="149.104.0.151" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="149.104.31.151" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="149.106.141.136" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="149.107.149.200" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="149.107.253.170" timeout=3d comment="bl.dennyhalim.com"
@@ -35527,6 +35528,7 @@ add list="dhbl-complete" address="173.239.217.149" timeout=3d comment="bl.dennyh
 add list="dhbl-complete" address="173.239.217.159" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="173.239.218.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="173.239.224.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="173.239.227.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="173.239.240.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="173.239.248.35" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="173.242.119.7" timeout=3d comment="bl.dennyhalim.com"
@@ -37412,6 +37414,7 @@ add list="dhbl-complete" address="181.37.130.81" timeout=3d comment="bl.dennyhal
 add list="dhbl-complete" address="181.41.20.152" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="181.41.168.230" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="181.45.132.0/23" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="181.46.39.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="181.46.66.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="181.46.160.79" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="181.46.185.0/24" timeout=3d comment="bl.dennyhalim.com"
@@ -41881,6 +41884,7 @@ add list="dhbl-complete" address="194.60.212.126" timeout=3d comment="bl.dennyha
 add list="dhbl-complete" address="194.60.212.204" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="194.60.212.228" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="194.60.248.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="194.61.40.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="194.62.244.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="194.63.140.103" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="194.63.140.126" timeout=3d comment="bl.dennyhalim.com"
