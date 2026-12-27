@@ -1,5 +1,5 @@
 # Generated from: etcompromised, alienvault, threatviewc2, censys, feodo
-# Entries: 2598
+# Entries: 2600
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-baseip" and comment="bl.dennyhalim.com"]
@@ -607,6 +607,7 @@ add list="dhbl-baseip" address="46.135.107.228" timeout=3d comment="bl.dennyhali
 add list="dhbl-baseip" address="46.183.218.151" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="46.224.137.15" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="46.232.234.107" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-baseip" address="46.249.103.127" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="46.250.227.219" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="46.253.45.10" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="47.86.184.71" timeout=3d comment="bl.dennyhalim.com"
@@ -1887,6 +1888,7 @@ add list="dhbl-baseip" address="154.125.228.145" timeout=3d comment="bl.dennyhal
 add list="dhbl-baseip" address="154.125.237.190" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="154.125.246.146" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="154.144.225.226" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-baseip" address="154.217.234.187" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="154.219.101.163" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="154.219.124.38" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="154.221.17.44" timeout=3d comment="bl.dennyhalim.com"

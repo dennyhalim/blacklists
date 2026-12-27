@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo
-# Entries: 6139
+# Entries: 6140
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-base3" and comment="bl.dennyhalim.com"]
@@ -587,6 +587,7 @@ add list="dhbl-base3" address="37.77.150.0/24" timeout=3d comment="bl.dennyhalim
 add list="dhbl-base3" address="37.111.56.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="37.120.153.42" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="37.140.251.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-base3" address="37.140.254.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="37.156.64.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="38.46.214.177" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="38.47.112.50" timeout=3d comment="bl.dennyhalim.com"

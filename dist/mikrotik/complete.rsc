@@ -1,5 +1,5 @@
 # Generated from: etblock, webserver, dshield30, abuseipdbnet, lessbogons, webclient, feodo, level2, etcompromised, alienvault, threatviewc2, censys, tif, graphicline
-# Entries: 48709
+# Entries: 48712
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-complete" and comment="bl.dennyhalim.com"]
@@ -5730,6 +5730,7 @@ add list="dhbl-complete" address="37.139.53.90" timeout=3d comment="bl.dennyhali
 add list="dhbl-complete" address="37.139.53.124" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="37.139.53.148" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="37.140.251.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="37.140.254.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="37.142.77.1" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="37.142.77.163" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="37.142.173.64" timeout=3d comment="bl.dennyhalim.com"
@@ -9854,6 +9855,7 @@ add list="dhbl-complete" address="46.238.200.101" timeout=3d comment="bl.dennyha
 add list="dhbl-complete" address="46.247.61.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="46.247.108.103" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="46.247.108.225" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="46.249.103.127" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="46.250.54.75" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="46.250.227.219" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="46.252.33.253" timeout=3d comment="bl.dennyhalim.com"
@@ -32385,6 +32387,7 @@ add list="dhbl-complete" address="154.213.38.227" timeout=3d comment="bl.dennyha
 add list="dhbl-complete" address="154.213.38.241" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="154.213.165.38" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="154.216.188.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-complete" address="154.217.234.187" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="154.217.251.226" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="154.219.101.163" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-complete" address="154.219.116.177" timeout=3d comment="bl.dennyhalim.com"
