@@ -11,7 +11,7 @@
 /ip dns static add regexp="(^|\\.)(tiktokcdn\-eu\.com|tiktokv\.eu|kwai\-pro\.com|dailymotion\.com|kwai\.net)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(capcut\.com|byteglb\.com|bamgrid\.com|fast\.com|primevideo\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(tubi\.io|kick\.com|tiktok\.tps\.dv\.tech|disneyplus\.com|paramountplus\.com)$" type=NXDOMAIN comment="streaming"
-/ip dns static add regexp="(^|\\.)(inkuai\.com|amemv\.com|kwai\.com|xiaohongshu\.com|douyin\.com)$" type=NXDOMAIN comment="streaming"
+/ip dns static add regexp="(^|\\.)(inkuai\.com|amemv\.com|kwai\.com|douyin\.com|xiaohongshu\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(zijieapi\.com|samsungcloud\.tv|tiktokrow\-cdn\.com|play\.mercadolibre\.com\.mx|douyinliving\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(mythad\.com|kwaipros\.com|pluto\.tv|ap4r\.com|kslawin\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(adaether\.com|aiv\-delivery\.net|discomax\.com|plex\.tv|indazn\.com)$" type=NXDOMAIN comment="streaming"
