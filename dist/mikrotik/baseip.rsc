@@ -1,5 +1,5 @@
 # Generated from: etcompromised, alienvault, threatviewc2, censys, feodo
-# Entries: 2581
+# Entries: 2580
 # Managed entries expire after: 3d
 /ip firewall address-list
 remove [find where list="dhbl-baseip" and comment="bl.dennyhalim.com"]
@@ -889,7 +889,6 @@ add list="dhbl-baseip" address="67.205.163.77" timeout=3d comment="bl.dennyhalim
 add list="dhbl-baseip" address="67.205.183.37" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="67.215.249.166" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="67.223.117.169" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-baseip" address="68.64.181.124" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="68.183.107.64" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="68.233.116.124" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-baseip" address="69.5.20.205" timeout=3d comment="bl.dennyhalim.com"
