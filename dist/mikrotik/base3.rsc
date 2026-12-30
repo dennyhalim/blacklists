@@ -2476,7 +2476,7 @@ add list="dhbl-base3" address="111.90.147.0/24" timeout=3d comment="bl.dennyhali
 add list="dhbl-base3" address="111.90.152.0/21" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="111.92.180.0/22" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="111.92.224.0/20" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-base3" address="111.113.88.0/24" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-base3" address="111.113.88.0/23" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="111.192.57.210" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="111.223.244.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-base3" address="112.90.143.0/24" timeout=3d comment="bl.dennyhalim.com"
