@@ -1,7 +1,7 @@
 [
   {
     "pattern": "casino",
-    "domains": 7233,
+    "domains": 7392,
     "tranco_protected_matches": 21,
     "examples": [
       "0-online-casino.us",
@@ -14,20 +14,33 @@
   },
   {
     "pattern": "bet",
-    "domains": 3021,
+    "domains": 3080,
     "tranco_protected_matches": 28,
     "examples": [
+      "0000bet-0000bet-app.com",
       "0000bet-bd.com",
       "0000bet-slot.com",
       "0007bet-brasil.com",
-      "0007bet-brazil.com",
-      "001bet01.cc"
+      "0007bet-brazil.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*bet[^.]*\\."
   },
   {
+    "pattern": "win",
+    "domains": 2629,
+    "tranco_protected_matches": 14,
+    "examples": [
+      "0000win55.casino",
+      "0007win.casino",
+      "0007win.poker",
+      "001win8.com",
+      "007win-vip.vip"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*win[^.]*\\."
+  },
+  {
     "pattern": "xbet",
-    "domains": 1922,
+    "domains": 1980,
     "tranco_protected_matches": 14,
     "examples": [
       "1-1xbet.casino",
@@ -39,34 +52,8 @@
     "suggested_regex": "(^|\\.)[^.]*xbet[^.]*\\."
   },
   {
-    "pattern": "win",
-    "domains": 1846,
-    "tranco_protected_matches": 14,
-    "examples": [
-      "0000win55.casino",
-      "0007win.casino",
-      "0007win.poker",
-      "001win8.com",
-      "007win.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*win[^.]*\\."
-  },
-  {
-    "pattern": "online",
-    "domains": 706,
-    "tranco_protected_matches": 4,
-    "examples": [
-      "0-online-casino.us",
-      "000-online-casino.com",
-      "10-deposit-casino-online-au.com",
-      "1win-chile-online.com",
-      "1win-online-entrance.xyz"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*online[^.]*\\."
-  },
-  {
     "pattern": "melbet",
-    "domains": 703,
+    "domains": 896,
     "tranco_protected_matches": 7,
     "examples": [
       "24melbet.com",
@@ -78,60 +65,34 @@
     "suggested_regex": "(^|\\.)[^.]*melbet[^.]*\\."
   },
   {
+    "pattern": "online",
+    "domains": 703,
+    "tranco_protected_matches": 4,
+    "examples": [
+      "0-online-casino.us",
+      "000-online-casino.com",
+      "10-deposit-casino-online-au.com",
+      "1win-bk-online.top",
+      "1win-bk-online1.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*online[^.]*\\."
+  },
+  {
     "pattern": "casinos",
-    "domains": 685,
+    "domains": 687,
     "tranco_protected_matches": 1,
     "examples": [
       "1000casinos.com",
       "10casinos.com",
       "123bet-casinos.org",
-      "20-euro-deposit-casinos.com",
-      "24casinos-no.com"
+      "20-dollardeposit-casinos-nz.org",
+      "20-euro-deposit-casinos.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*casinos[^.]*\\."
   },
   {
-    "pattern": "slot",
-    "domains": 495,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "0000bet-slot.com",
-      "1111bet-slot.com",
-      "1122bet-slot.com",
-      "11hilo-slot.vip",
-      "139bet-slot.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*slot[^.]*\\."
-  },
-  {
-    "pattern": "mostbet",
-    "domains": 490,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "amp-mostbet-casino.click",
-      "app-casino-mostbet.ru",
-      "app-mostbet-en.com",
-      "aviator-mostbet-casino.ru",
-      "azer-mostbet-giris.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*mostbet[^.]*\\."
-  },
-  {
-    "pattern": "vavadacasino",
-    "domains": 485,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "vavadacasino-3753.com",
-      "vavadacasino-es.click",
-      "vavadacasino-es.top",
-      "vavadacasino-es.website",
-      "vavadacasino-hu.org"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vavadacasino[^.]*\\."
-  },
-  {
     "pattern": "mellstroycasino",
-    "domains": 483,
+    "domains": 626,
     "tranco_protected_matches": 0,
     "examples": [
       "mellstroycasino.com",
@@ -143,21 +104,73 @@
     "suggested_regex": "(^|\\.)[^.]*mellstroycasino[^.]*\\."
   },
   {
-    "pattern": "slots",
-    "domains": 399,
+    "pattern": "slot",
+    "domains": 524,
     "tranco_protected_matches": 0,
     "examples": [
-      "168slots.express",
-      "168slots.life",
+      "0000bet-slot.com",
+      "1111bet-slot.com",
+      "1122bet-slot.com",
+      "11hilo-slot.vip",
+      "139bet-slot.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*slot[^.]*\\."
+  },
+  {
+    "pattern": "vavadacasino",
+    "domains": 516,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1vavadacasino.xyz",
+      "vavadacasino-3753.com",
+      "vavadacasino-es.click",
+      "vavadacasino-es.top",
+      "vavadacasino-es.website"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vavadacasino[^.]*\\."
+  },
+  {
+    "pattern": "vip",
+    "domains": 441,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "007win-vip.vip",
+      "03win-vip.com",
+      "050vip9.com",
+      "11bet-vip.vip",
+      "123bet-vip.org"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vip[^.]*\\."
+  },
+  {
+    "pattern": "mostbet",
+    "domains": 409,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "amp-mostbet-casino.click",
+      "amp-mostbet-casino.sbs",
+      "app-casino-mostbet.ru",
+      "app-mostbet-en.com",
+      "aviator-mostbet-casino.ru"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*mostbet[^.]*\\."
+  },
+  {
+    "pattern": "slots",
+    "domains": 386,
+    "tranco_protected_matches": 0,
+    "examples": [
       "1slots.app",
       "1win-uzb-slots.com",
-      "1x-slots-argentina-bonus.com"
+      "1x-slots-argentina-bonus.com",
+      "2-free-slots.com",
+      "2026slots.onl"
     ],
     "suggested_regex": "(^|\\.)[^.]*slots[^.]*\\."
   },
   {
     "pattern": "play",
-    "domains": 348,
+    "domains": 343,
     "tranco_protected_matches": 1,
     "examples": [
       "12play-casino.net",
@@ -169,21 +182,8 @@
     "suggested_regex": "(^|\\.)[^.]*play[^.]*\\."
   },
   {
-    "pattern": "vip",
-    "domains": 335,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "03win-vip.com",
-      "050vip9.com",
-      "123bet-vip.org",
-      "19slot-vip.com",
-      "1win-vip-free.link"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vip[^.]*\\."
-  },
-  {
     "pattern": "bets",
-    "domains": 295,
+    "domains": 311,
     "tranco_protected_matches": 2,
     "examples": [
       "0007-bets.com",
@@ -196,7 +196,7 @@
   },
   {
     "pattern": "jojobet",
-    "domains": 291,
+    "domains": 306,
     "tranco_protected_matches": 0,
     "examples": [
       "1021jojobet.vip",
@@ -209,59 +209,46 @@
   },
   {
     "pattern": "official",
-    "domains": 220,
+    "domains": 260,
     "tranco_protected_matches": 2,
     "examples": [
       "168bet-official.com",
+      "1win-iii-official19.top",
       "1win-india-official.plus",
-      "1win-nnn-official5.xyz",
-      "1win-official.rest",
-      "1win-official.today"
+      "1win-jjj-official22.top",
+      "1win-lpq-official19.top"
     ],
     "suggested_regex": "(^|\\.)[^.]*official[^.]*\\."
   },
   {
-    "pattern": "stake",
-    "domains": 202,
-    "tranco_protected_matches": 5,
+    "pattern": "ufabet",
+    "domains": 234,
+    "tranco_protected_matches": 1,
     "examples": [
-      "ar-stake-casino.com",
-      "bet-stake.com",
-      "betmoon-stake.icu",
-      "casino-stake-fr.com",
-      "my-stake.bet"
+      "123ufabet.org",
+      "1ufabet.casino",
+      "1ufabet.run",
+      "1ufabet94.com",
+      "4ufabet.lol"
     ],
-    "suggested_regex": "(^|\\.)[^.]*stake[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*ufabet[^.]*\\."
   },
   {
     "pattern": "app",
-    "domains": 199,
+    "domains": 216,
     "tranco_protected_matches": 0,
     "examples": [
+      "0000bet-0000bet-app.com",
       "1111app.casino",
-      "1win-app-11.cfd",
-      "1win-app-apk.com",
-      "1win-app.bet",
-      "1win-casino-app-review.com"
+      "123app.casino",
+      "123app.poker",
+      "188bet-app.top"
     ],
     "suggested_regex": "(^|\\.)[^.]*app[^.]*\\."
   },
   {
-    "pattern": "riobet",
-    "domains": 193,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "riobet-015m.fun",
-      "riobet-034.com",
-      "riobet-13s3.top",
-      "riobet-1dom.top",
-      "riobet-24amp.top"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*riobet[^.]*\\."
-  },
-  {
     "pattern": "azino",
-    "domains": 183,
+    "domains": 213,
     "tranco_protected_matches": 0,
     "examples": [
       "azino-casino1576.top",
@@ -273,8 +260,34 @@
     "suggested_regex": "(^|\\.)[^.]*azino[^.]*\\."
   },
   {
+    "pattern": "pin",
+    "domains": 209,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "aviator-pin-up.casino",
+      "casino-bet-pin-up-br.com",
+      "casino-bet-pin-up-brasil.com",
+      "casino-entrar-pin-up.com",
+      "casino-pin-up-bet-br.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pin[^.]*\\."
+  },
+  {
+    "pattern": "stake",
+    "domains": 193,
+    "tranco_protected_matches": 5,
+    "examples": [
+      "ar-stake-casino.com",
+      "bet-stake.com",
+      "betmoon-stake.icu",
+      "casino-stake-fr.com",
+      "my-stake.bet"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*stake[^.]*\\."
+  },
+  {
     "pattern": "giris",
-    "domains": 179,
+    "domains": 180,
     "tranco_protected_matches": 0,
     "examples": [
       "1-to-win-giris-tur.live",
@@ -286,8 +299,34 @@
     "suggested_regex": "(^|\\.)[^.]*giris[^.]*\\."
   },
   {
+    "pattern": "riobet",
+    "domains": 176,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "riobet-0034.sbs",
+      "riobet-015m.fun",
+      "riobet-034.com",
+      "riobet-126.buzz",
+      "riobet-13s3.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*riobet[^.]*\\."
+  },
+  {
+    "pattern": "imajbet",
+    "domains": 168,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1290imajbet.com",
+      "1444imajbet.com",
+      "1669imajbet.com",
+      "1imajbet.vip",
+      "imaj-imajbet.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*imajbet[^.]*\\."
+  },
+  {
     "pattern": "pincocasino",
-    "domains": 177,
+    "domains": 168,
     "tranco_protected_matches": 0,
     "examples": [
       "1pincocasino.com",
@@ -297,6 +336,58 @@
       "pincocasino-777.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*pincocasino[^.]*\\."
+  },
+  {
+    "pattern": "top",
+    "domains": 168,
+    "tranco_protected_matches": 2,
+    "examples": [
+      "1win-2top.top",
+      "1win-top1.win",
+      "1win-top8.top",
+      "1xbet-casino-top1.ru",
+      "1xbet-top-betting.ru"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*top[^.]*\\."
+  },
+  {
+    "pattern": "king",
+    "domains": 167,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "14king88.casino",
+      "17king88.casino",
+      "24king-slot.live",
+      "2king88.casino",
+      "32king.casino"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*king[^.]*\\."
+  },
+  {
+    "pattern": "joycasino",
+    "domains": 162,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "50joycasino.co",
+      "525joycasino.com",
+      "554joycasino.com",
+      "777joycasino.xyz",
+      "best-joycasino.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*joycasino[^.]*\\."
+  },
+  {
+    "pattern": "club",
+    "domains": 158,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1win-club.tg",
+      "388bet-club.com",
+      "4466club.poker",
+      "666club.poker",
+      "789club.al"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*club[^.]*\\."
   },
   {
     "pattern": "game",
@@ -312,177 +403,60 @@
     "suggested_regex": "(^|\\.)[^.]*game[^.]*\\."
   },
   {
-    "pattern": "top",
-    "domains": 153,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "1xbet-casino-top1.ru",
-      "1xbet-top-betting.ru",
-      "1xbet-top-casino.com",
-      "1xbet-top-casino.ru",
-      "1xbet-top-online.ru"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*top[^.]*\\."
-  },
-  {
     "pattern": "one",
-    "domains": 151,
+    "domains": 154,
     "tranco_protected_matches": 0,
     "examples": [
       "1one789.casino",
       "1one789.poker",
+      "1win-one.top",
       "2one789.casino",
-      "7788one.com",
-      "77one789.casino"
+      "7788one.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*one[^.]*\\."
   },
   {
-    "pattern": "imajbet",
-    "domains": 149,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1290imajbet.com",
-      "1444imajbet.com",
-      "1669imajbet.com",
-      "1imajbet.vip",
-      "imaj-imajbet.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*imajbet[^.]*\\."
-  },
-  {
-    "pattern": "club",
-    "domains": 149,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1win-club.tg",
-      "388bet-club.com",
-      "789club.al",
-      "789club.am",
-      "789club.ba"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*club[^.]*\\."
-  },
-  {
-    "pattern": "king",
-    "domains": 146,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "14king88.casino",
-      "17king88.casino",
-      "24king-slot.live",
-      "2king88.casino",
-      "32king.casino"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*king[^.]*\\."
-  },
-  {
-    "pattern": "ufabet",
-    "domains": 145,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "123ufabet.org",
-      "1ufabet.casino",
-      "1ufabet.run",
-      "1ufabet94.com",
-      "4ufabet.lol"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*ufabet[^.]*\\."
-  },
-  {
-    "pattern": "betwinner",
-    "domains": 141,
-    "tranco_protected_matches": 1,
-    "examples": [
-      "betwinner-01839.today",
-      "betwinner-02072.bar",
-      "betwinner-02091.bar",
-      "betwinner-03115.top",
-      "betwinner-05998.top"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*betwinner[^.]*\\."
-  },
-  {
-    "pattern": "poker",
-    "domains": 137,
-    "tranco_protected_matches": 4,
-    "examples": [
-      "247casino-poker.com",
-      "373poker-official.site",
-      "373poker.org",
-      "409poker.com",
-      "777poker.games"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*poker[^.]*\\."
-  },
-  {
-    "pattern": "bonus",
-    "domains": 134,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "150-prozent-casino-bonus.de",
-      "150casino-bonus.de",
-      "1win-azerbaycan-bonus500.top",
-      "1win-claim-bonus.com",
-      "1x-slots-argentina-bonus.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*bonus[^.]*\\."
-  },
-  {
     "pattern": "the",
-    "domains": 134,
+    "domains": 135,
     "tranco_protected_matches": 0,
     "examples": [
       "cash-the-gold-collect-and-win.com",
       "coin-win-express-hold-the-spin.ee",
       "kendle-in-the-wind.com",
       "na0the.casino",
-      "the-bartender-slot.com"
+      "the-alphabet-community.org"
     ],
     "suggested_regex": "(^|\\.)[^.]*the[^.]*\\."
   },
   {
-    "pattern": "joycasino",
-    "domains": 125,
+    "pattern": "bonus",
+    "domains": 133,
     "tranco_protected_matches": 0,
     "examples": [
-      "50joycasino.co",
-      "525joycasino.com",
-      "554joycasino.com",
-      "777joycasino.xyz",
-      "best-joycasino.top"
+      "150-prozent-casino-bonus.de",
+      "150casino-bonus.de",
+      "1win-azerbaycan-bonus500.top",
+      "1x-slots-argentina-bonus.com",
+      "1xbet-bonus-cpl.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*joycasino[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*bonus[^.]*\\."
   },
   {
-    "pattern": "wink",
-    "domains": 122,
-    "tranco_protected_matches": 0,
+    "pattern": "poker",
+    "domains": 132,
+    "tranco_protected_matches": 4,
     "examples": [
-      "1tv-okko-kion-wink.ru",
-      "1wink.casino",
-      "aida-8-wink.online",
-      "aida-8-wink.ru",
-      "aida-wink-start.online"
+      "232poker.beer",
+      "247casino-poker.com",
+      "373poker-official.site",
+      "373poker.org",
+      "409poker.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*wink[^.]*\\."
-  },
-  {
-    "pattern": "france",
-    "domains": 115,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1xbet-france.org",
-      "aphroditecasino-france.org",
-      "arlequincasinos-france.com",
-      "azurcasino2-france.org",
-      "bdmbetcasino-france.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*france[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*poker[^.]*\\."
   },
   {
     "pattern": "lucky",
-    "domains": 114,
+    "domains": 120,
     "tranco_protected_matches": 0,
     "examples": [
       "1xbet-lucky-offer.com",
@@ -494,8 +468,73 @@
     "suggested_regex": "(^|\\.)[^.]*lucky[^.]*\\."
   },
   {
+    "pattern": "betwinner",
+    "domains": 120,
+    "tranco_protected_matches": 1,
+    "examples": [
+      "betwinner-01839.today",
+      "betwinner-02072.bar",
+      "betwinner-02091.bar",
+      "betwinner-06033.bar",
+      "betwinner-06099.today"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*betwinner[^.]*\\."
+  },
+  {
+    "pattern": "live",
+    "domains": 116,
+    "tranco_protected_matches": 2,
+    "examples": [
+      "188bet-casino-live.com",
+      "1win-bk-live-1.top",
+      "1win-bk-live-2.top",
+      "1win-bk-live.top",
+      "1xbet-live907.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*live[^.]*\\."
+  },
+  {
+    "pattern": "sunwin",
+    "domains": 116,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "a-sunwin.com",
+      "cll-sunwin.com",
+      "h7-sunwin.com",
+      "play3-sunwin.com",
+      "sunwin-178.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*sunwin[^.]*\\."
+  },
+  {
+    "pattern": "shbet",
+    "domains": 116,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "api.shbet3.com",
+      "link-shbet.app",
+      "m.shbet.love",
+      "n-shbet.com",
+      "shbet-1.vip"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*shbet[^.]*\\."
+  },
+  {
+    "pattern": "best",
+    "domains": 115,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1win-best-site1.top",
+      "1win-best-site10.top",
+      "1xbet-best-promo.com",
+      "39best.casino",
+      "789best.casino"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*best[^.]*\\."
+  },
+  {
     "pattern": "onwin",
-    "domains": 114,
+    "domains": 115,
     "tranco_protected_matches": 0,
     "examples": [
       "mobil-onwin.cam",
@@ -507,21 +546,8 @@
     "suggested_regex": "(^|\\.)[^.]*onwin[^.]*\\."
   },
   {
-    "pattern": "live",
-    "domains": 108,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "188bet-casino-live.com",
-      "1xbet-live907.top",
-      "24live.casino",
-      "24live.com",
-      "6623live.casino"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*live[^.]*\\."
-  },
-  {
     "pattern": "vodkacasino",
-    "domains": 108,
+    "domains": 115,
     "tranco_protected_matches": 0,
     "examples": [
       "vodkacasino-play11.top",
@@ -533,34 +559,60 @@
     "suggested_regex": "(^|\\.)[^.]*vodkacasino[^.]*\\."
   },
   {
-    "pattern": "shbet",
-    "domains": 107,
+    "pattern": "wink",
+    "domains": 112,
     "tranco_protected_matches": 0,
     "examples": [
-      "api.shbet3.com",
-      "link-shbet.app",
-      "m.shbet.love",
-      "n-shbet.com",
-      "shbet-12.com"
+      "1tv-okko-kion-wink.ru",
+      "1wink.casino",
+      "aida-8-wink.online",
+      "aida-8-wink.ru",
+      "aida-wink-start.ru"
     ],
-    "suggested_regex": "(^|\\.)[^.]*shbet[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*wink[^.]*\\."
   },
   {
-    "pattern": "best",
-    "domains": 106,
+    "pattern": "france",
+    "domains": 109,
     "tranco_protected_matches": 0,
     "examples": [
-      "1xbet-best-promo.com",
-      "789best.casino",
-      "7k-best.casino",
-      "all-best-betting-sites.com",
-      "athena666best.xyz"
+      "1xbet-france.org",
+      "aphroditecasino-france.org",
+      "arlequincasinos-france.com",
+      "azurcasino2-france.org",
+      "bdmbetcasino-france.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*best[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*france[^.]*\\."
+  },
+  {
+    "pattern": "apk",
+    "domains": 108,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "123apk.casino",
+      "1win-apk-63.buzz",
+      "1win-apk-82.buzz",
+      "1win-apk-86.buzz",
+      "1win-apk.top"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*apk[^.]*\\."
+  },
+  {
+    "pattern": "new",
+    "domains": 108,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1xbet-new.com",
+      "33win-new.asia",
+      "789new.poker",
+      "8888new.poker",
+      "888new1.casino"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*new[^.]*\\."
   },
   {
     "pattern": "leon",
-    "domains": 106,
+    "domains": 108,
     "tranco_protected_matches": 1,
     "examples": [
       "aus-leon-casino.com",
@@ -573,7 +625,7 @@
   },
   {
     "pattern": "australia",
-    "domains": 104,
+    "domains": 102,
     "tranco_protected_matches": 0,
     "examples": [
       "10bet-australia.cyou",
@@ -586,29 +638,16 @@
   },
   {
     "pattern": "pinco",
-    "domains": 104,
+    "domains": 101,
     "tranco_protected_matches": 0,
     "examples": [
+      "2027pinco.casino",
       "casino-pinco-ozbekiston.com",
       "casino-pinco-ozbekiston.net",
       "casino-pinco-ozbekiston.org",
-      "casino-pinco-uz.com",
-      "casino-pinco-uz.net"
+      "casino-pinco-uz.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*pinco[^.]*\\."
-  },
-  {
-    "pattern": "new",
-    "domains": 102,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1xbet-new.com",
-      "789new.poker",
-      "8888new.poker",
-      "888new1.casino",
-      "888new10.casino"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*new[^.]*\\."
   },
   {
     "pattern": "onjabet",
@@ -637,43 +676,17 @@
     "suggested_regex": "(^|\\.)[^.]*dakprts[^.]*\\."
   },
   {
-    "pattern": "apk",
-    "domains": 96,
-    "tranco_protected_matches": 0,
+    "pattern": "fun",
+    "domains": 97,
+    "tranco_protected_matches": 1,
     "examples": [
-      "123apk.casino",
-      "1win-apk-63.buzz",
-      "1win-apk-82.buzz",
-      "1win-app-apk.com",
-      "1xbet-apk-1.com"
+      "2288fun.com",
+      "22fun-slot.org",
+      "22fun.poker",
+      "78win-fun.asia",
+      "7fun7.poker"
     ],
-    "suggested_regex": "(^|\\.)[^.]*apk[^.]*\\."
-  },
-  {
-    "pattern": "lordcasino",
-    "domains": 96,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "lordcasino.cfd",
-      "lordcasino101.com",
-      "lordcasino102.com",
-      "lordcasino103.com",
-      "lordcasino176.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*lordcasino[^.]*\\."
-  },
-  {
-    "pattern": "sunwin",
-    "domains": 95,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "a-sunwin.com",
-      "cll-sunwin.com",
-      "h7-sunwin.com",
-      "play3-sunwin.com",
-      "sunwin-178.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*sunwin[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*fun[^.]*\\."
   },
   {
     "pattern": "nsncasino",
@@ -689,17 +702,30 @@
     "suggested_regex": "(^|\\.)[^.]*nsncasino[^.]*\\."
   },
   {
-    "pattern": "betting",
+    "pattern": "lordcasino",
     "domains": 93,
-    "tranco_protected_matches": 1,
+    "tranco_protected_matches": 0,
     "examples": [
-      "1win-betting-ar.com",
-      "1win-betting-casino.com",
-      "1win-betting.ink",
-      "1xbet-betting-casino.ru",
-      "1xbet-betting-online.ru"
+      "lordcasino.cfd",
+      "lordcasino101.com",
+      "lordcasino102.com",
+      "lordcasino103.com",
+      "lordcasino176.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*betting[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*lordcasino[^.]*\\."
+  },
+  {
+    "pattern": "pokerdom",
+    "domains": 90,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "ao77pokerdom.xyz",
+      "club-pokerdom.buzz",
+      "fortuna-pokerdom-ncrie8.top",
+      "free-pokerdom.xyz",
+      "pokerdom-2026-026.fun"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pokerdom[^.]*\\."
   },
   {
     "pattern": "wowbet",
@@ -715,43 +741,56 @@
     "suggested_regex": "(^|\\.)[^.]*wowbet[^.]*\\."
   },
   {
-    "pattern": "fun",
+    "pattern": "betting",
     "domains": 89,
     "tranco_protected_matches": 1,
     "examples": [
-      "2288fun.com",
-      "22fun-slot.org",
-      "22fun.poker",
-      "7fun7.poker",
-      "858fun.com"
+      "1win-betting-ar.com",
+      "1win-betting-casino.com",
+      "1win-betting.ink",
+      "1xbet-betting-casino.ru",
+      "1xbet-betting-online.ru"
     ],
-    "suggested_regex": "(^|\\.)[^.]*fun[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*betting[^.]*\\."
   },
   {
     "pattern": "igraslots",
-    "domains": 88,
+    "domains": 89,
     "tranco_protected_matches": 0,
     "examples": [
       "igraslots110.buzz",
       "igraslots116.online",
       "igraslots120.garden",
-      "igraslots155.casa",
-      "igraslots168.casa"
+      "igraslots139.garden",
+      "igraslots155.casa"
     ],
     "suggested_regex": "(^|\\.)[^.]*igraslots[^.]*\\."
   },
   {
     "pattern": "games",
-    "domains": 87,
+    "domains": 88,
     "tranco_protected_matches": 4,
     "examples": [
       "1337games.io",
       "1xbet-casino-games.ru",
+      "1xslots-games.site",
       "23win-games.net",
-      "247games.in",
-      "37games.com"
+      "247games.in"
     ],
     "suggested_regex": "(^|\\.)[^.]*games[^.]*\\."
+  },
+  {
+    "pattern": "vodka",
+    "domains": 85,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1vodka.casino",
+      "2027vodka.casino",
+      "casino-vodka-talosu.top",
+      "casino-vodka.top",
+      "casino1vodka.buzz"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vodka[^.]*\\."
   },
   {
     "pattern": "onlinecasino",
@@ -767,21 +806,8 @@
     "suggested_regex": "(^|\\.)[^.]*onlinecasino[^.]*\\."
   },
   {
-    "pattern": "grandpashabet",
-    "domains": 83,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1311grandpashabet.xyz",
-      "1356grandpashabet.pro",
-      "14636grandpashabet.com",
-      "2201grandpashabet.com",
-      "2205grandpashabet.xyz"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*grandpashabet[^.]*\\."
-  },
-  {
     "pattern": "winwin",
-    "domains": 81,
+    "domains": 84,
     "tranco_protected_matches": 1,
     "examples": [
       "13winwin.app",
@@ -793,17 +819,56 @@
     "suggested_regex": "(^|\\.)[^.]*winwin[^.]*\\."
   },
   {
-    "pattern": "spin",
+    "pattern": "grandpashabet",
+    "domains": 81,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1311grandpashabet.xyz",
+      "1356grandpashabet.pro",
+      "14636grandpashabet.com",
+      "2201grandpashabet.com",
+      "2205grandpashabet.xyz"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*grandpashabet[^.]*\\."
+  },
+  {
+    "pattern": "vin",
+    "domains": 81,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1g88vin.casino",
+      "1vin.casino",
+      "22vin.poker",
+      "23vin.casino",
+      "23vin.poker"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vin[^.]*\\."
+  },
+  {
+    "pattern": "vdcasino",
+    "domains": 81,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "2306vdcasino.com",
+      "816vdcasino.xyz",
+      "betcup-vdcasino.xyz",
+      "vdcasino-giris-ci-2026.vip",
+      "vdcasino-giris-cl-2026.vip"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*vdcasino[^.]*\\."
+  },
+  {
+    "pattern": "amp",
     "domains": 80,
     "tranco_protected_matches": 0,
     "examples": [
-      "1xslots-777-spin.mom",
-      "abs-spin.xyz",
-      "aktualnoe-mega-spin.casino",
-      "ally-spin-casino.ch",
-      "alter-spin-casino.pro"
+      "1x-bet-amp.com",
+      "ajoslot-amp1.xyz",
+      "amp-hitamslot.plus",
+      "amp-ibetslotseru.com",
+      "amp-imanbanget.xyz"
     ],
-    "suggested_regex": "(^|\\.)[^.]*spin[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*amp[^.]*\\."
   },
   {
     "pattern": "api",
@@ -819,8 +884,34 @@
     "suggested_regex": "(^|\\.)[^.]*api[^.]*\\."
   },
   {
-    "pattern": "winner",
+    "pattern": "debet",
+    "domains": 79,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "api2.debet.uk",
+      "d1.debet.cx",
+      "d1.debet.gd",
+      "d1.debet.gs",
+      "d1.debet.info"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*debet[^.]*\\."
+  },
+  {
+    "pattern": "kubet",
     "domains": 78,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "kubet-1.vip",
+      "kubet-6566.net",
+      "kubet-777.com",
+      "kubet-789.com",
+      "kubet-ao-polo.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*kubet[^.]*\\."
+  },
+  {
+    "pattern": "winner",
+    "domains": 75,
     "tranco_protected_matches": 2,
     "examples": [
       "1-winner-ci.com",
@@ -832,43 +923,17 @@
     "suggested_regex": "(^|\\.)[^.]*winner[^.]*\\."
   },
   {
-    "pattern": "xslots",
-    "domains": 78,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1xslots-048.buzz",
-      "1xslots-2yk7d.fun",
-      "1xslots-3h3o2.fun",
-      "1xslots-6bpak.fun",
-      "1xslots-777-spin.mom"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*xslots[^.]*\\."
-  },
-  {
-    "pattern": "access",
-    "domains": 76,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1xbet-instant-access.com",
-      "access-casino.sbs",
-      "access-prize-royal.casino",
-      "guide-official-access.casino",
-      "luck-access-win.fun"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*access[^.]*\\."
-  },
-  {
-    "pattern": "kubet",
+    "pattern": "spin",
     "domains": 75,
     "tranco_protected_matches": 0,
     "examples": [
-      "kubet-11.wiki",
-      "kubet-6566.net",
-      "kubet-777.com",
-      "kubet-789.com",
-      "kubet-ao-polo.com"
+      "1xslots-777-spin.mom",
+      "abs-spin.xyz",
+      "aktualnoe-mega-spin.casino",
+      "ally-spin-casino.ch",
+      "alter-spin-casino.pro"
     ],
-    "suggested_regex": "(^|\\.)[^.]*kubet[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*spin[^.]*\\."
   },
   {
     "pattern": "icecasino",
@@ -884,56 +949,82 @@
     "suggested_regex": "(^|\\.)[^.]*icecasino[^.]*\\."
   },
   {
-    "pattern": "debet",
-    "domains": 73,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "api2.debet.uk",
-      "d1.debet.cx",
-      "d1.debet.gd",
-      "d1.debet.gs",
-      "d1.debet.info"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*debet[^.]*\\."
-  },
-  {
-    "pattern": "vodka",
-    "domains": 72,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1vodka.casino",
-      "casino-vodka-talosu.top",
-      "casino-vodka.top",
-      "casino1vodka.buzz",
-      "casino1vodka.top"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vodka[^.]*\\."
-  },
-  {
     "pattern": "web",
-    "domains": 72,
+    "domains": 74,
     "tranco_protected_matches": 3,
     "examples": [
       "20betcasino-web.com",
       "32win-web.com",
+      "33win-web.asia",
       "4rabet-online-web-app.click",
-      "4rabet-web.com",
-      "8xbet-web.net"
+      "4rabet-web.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*web[^.]*\\."
   },
   {
-    "pattern": "vdcasino",
+    "pattern": "pinup",
+    "domains": 74,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "aviator-pinup-casino.ru",
+      "casino-pinup-bangladesh.com",
+      "casino-pinup-online.ru",
+      "casino-pinup.ca",
+      "casino-pinup.com.tr"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*pinup[^.]*\\."
+  },
+  {
+    "pattern": "login",
+    "domains": 73,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "188bet-login.net",
+      "1win-bet-login.lol",
+      "1xcasino-login-korea.com",
+      "1xcasino-login-kr.com",
+      "1xcasino-login.app"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*login[^.]*\\."
+  },
+  {
+    "pattern": "tarafbet",
+    "domains": 73,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "m-tarafbet1554.com",
+      "tarafbet-cold.vip",
+      "tarafbet-girisadresi.com",
+      "tarafbet-girisadressi.com",
+      "tarafbet-girisyap.com"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*tarafbet[^.]*\\."
+  },
+  {
+    "pattern": "kbet",
     "domains": 72,
     "tranco_protected_matches": 0,
     "examples": [
-      "2306vdcasino.com",
-      "816vdcasino.xyz",
-      "betcup-vdcasino.xyz",
-      "vdcasino-giris-ci-2026.vip",
-      "vdcasino-giris-cl-2026.vip"
+      "118kbet.com",
+      "168kbet.com",
+      "228kbet.com",
+      "338kbet.com",
+      "3kbet.poker"
     ],
-    "suggested_regex": "(^|\\.)[^.]*vdcasino[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*kbet[^.]*\\."
+  },
+  {
+    "pattern": "xslots",
+    "domains": 72,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "1xslots-048.buzz",
+      "1xslots-2yk7d.fun",
+      "1xslots-6bpak.fun",
+      "1xslots-777-spin.mom",
+      "1xslots-7fr39.fun"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*xslots[^.]*\\."
   },
   {
     "pattern": "sin",
@@ -949,21 +1040,21 @@
     "suggested_regex": "(^|\\.)[^.]*sin[^.]*\\."
   },
   {
-    "pattern": "tarafbet",
-    "domains": 72,
+    "pattern": "betcasino",
+    "domains": 70,
     "tranco_protected_matches": 0,
     "examples": [
-      "tarafbet-cold.vip",
-      "tarafbet-girisadresi.com",
-      "tarafbet-girisadressi.com",
-      "tarafbet-girisyap.com",
-      "tarafbet-hidden.vip"
+      "10betcasino-es.click",
+      "10betcasino-es.top",
+      "10betcasino-es.website",
+      "11betcasino.one",
+      "11betcasino.vip"
     ],
-    "suggested_regex": "(^|\\.)[^.]*tarafbet[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*betcasino[^.]*\\."
   },
   {
     "pattern": "catcasino",
-    "domains": 71,
+    "domains": 70,
     "tranco_protected_matches": 0,
     "examples": [
       "catcasino-165.sbs",
@@ -975,69 +1066,30 @@
     "suggested_regex": "(^|\\.)[^.]*catcasino[^.]*\\."
   },
   {
-    "pattern": "login",
-    "domains": 70,
+    "pattern": "wins",
+    "domains": 68,
     "tranco_protected_matches": 0,
     "examples": [
-      "188bet-login.net",
-      "1win-bet-login.lol",
-      "1xcasino-login-korea.com",
-      "1xcasino-login-kr.com",
-      "1xcasino-login.app"
+      "168win-wins.com",
+      "168win-wins.live",
+      "168win-wins.online",
+      "168win-wins.xyz",
+      "1wins-app.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*login[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*wins[^.]*\\."
   },
   {
-    "pattern": "amp",
-    "domains": 70,
-    "tranco_protected_matches": 0,
+    "pattern": "jun",
+    "domains": 66,
+    "tranco_protected_matches": 2,
     "examples": [
-      "1x-bet-amp.com",
-      "ajoslot-amp1.site",
-      "ajoslot-amp1.xyz",
-      "amp-hitamslot.plus",
-      "amp-hotowin.xyz"
+      "dangnhap-jun88.com",
+      "jun-68.casino",
+      "jun15.vip",
+      "jun2.poker",
+      "jun68.poker"
     ],
-    "suggested_regex": "(^|\\.)[^.]*amp[^.]*\\."
-  },
-  {
-    "pattern": "pinup",
-    "domains": 67,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "aviator-pinup-casino.ru",
-      "casino-pinup-bangladesh.com",
-      "casino-pinup-online.ru",
-      "casino-pinup.ca",
-      "casino-pinup.com.tr"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*pinup[^.]*\\."
-  },
-  {
-    "pattern": "kbet",
-    "domains": 65,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "118kbet.com",
-      "168kbet.com",
-      "228kbet.com",
-      "338kbet.com",
-      "3kbet.poker"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*kbet[^.]*\\."
-  },
-  {
-    "pattern": "link",
-    "domains": 65,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "12bet-link.vip",
-      "1xbet-link.asia",
-      "1xbet-link.net",
-      "20betcasino-link.com",
-      "89bet-link.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*link[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*jun[^.]*\\."
   },
   {
     "pattern": "pro",
@@ -1046,15 +1098,28 @@
     "examples": [
       "1xbet-pro.click",
       "1xbet-pro905.fun",
+      "20-bet-pro.com",
       "33win-pro.com",
-      "789bet-pro.com",
-      "78win-pro.com"
+      "789bet-pro.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*pro[^.]*\\."
   },
   {
-    "pattern": "canada",
+    "pattern": "panda",
     "domains": 64,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "golden-panda-casino.com",
+      "golden-panda-casinoonline.nl",
+      "golden-panda.casino",
+      "panda-casino-btpr.online",
+      "panda-casino-ltjh.online"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*panda[^.]*\\."
+  },
+  {
+    "pattern": "canada",
+    "domains": 63,
     "tranco_protected_matches": 0,
     "examples": [
       "1-onlinecasino-canada.com",
@@ -1066,54 +1131,28 @@
     "suggested_regex": "(^|\\.)[^.]*canada[^.]*\\."
   },
   {
-    "pattern": "betcasino",
-    "domains": 64,
+    "pattern": "link",
+    "domains": 63,
     "tranco_protected_matches": 0,
     "examples": [
-      "10betcasino-es.click",
-      "10betcasino-es.top",
-      "10betcasino-es.website",
-      "19betcasino.bet",
-      "1x-betcasino.com"
+      "12bet-link.vip",
+      "1xbet-link.asia",
+      "1xbet-link.net",
+      "20betcasino-link.com",
+      "89bet-link.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*betcasino[^.]*\\."
-  },
-  {
-    "pattern": "wins",
-    "domains": 64,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "168win-wins.xyz",
-      "1wins-app.com",
-      "1wins-az.pro",
-      "1wins-bet.co.za",
-      "1wins-br.top"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*wins[^.]*\\."
-  },
-  {
-    "pattern": "vin",
-    "domains": 64,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1g88vin.casino",
-      "1vin.casino",
-      "22vin.poker",
-      "32vin.poker",
-      "32vin1.casino"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*vin[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*link[^.]*\\."
   },
   {
     "pattern": "twin",
-    "domains": 64,
+    "domains": 63,
     "tranco_protected_matches": 0,
     "examples": [
-      "aidigital-twin.xyz",
+      "1win-twin.top",
       "aphex-twin.com",
       "casino-twin.xyz",
-      "cycling-twin.com",
-      "cycling-twin.online"
+      "closet-twin.com",
+      "cycling-twin.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*twin[^.]*\\."
   },
@@ -1124,54 +1163,54 @@
     "examples": [
       "33beta.com",
       "789beta.com",
+      "8k-beta.cam",
       "api.33beta.com",
-      "app-beta-whatsapp.com",
       "backend-beta.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*beta[^.]*\\."
   },
   {
-    "pattern": "pokerdom",
-    "domains": 62,
+    "pattern": "selectorcasino",
+    "domains": 61,
     "tranco_protected_matches": 0,
     "examples": [
-      "ao77pokerdom.xyz",
-      "club-pokerdom.buzz",
-      "fortuna-pokerdom-ncrie8.top",
-      "free-pokerdom.xyz",
-      "pokerdom-2026-026.fun"
+      "selectorcasino.vegas",
+      "selectorcasino008.com",
+      "selectorcasino0103.top",
+      "selectorcasino0169.top",
+      "selectorcasino025.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*pokerdom[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*selectorcasino[^.]*\\."
   },
   {
-    "pattern": "yep",
-    "domains": 62,
+    "pattern": "ufa",
+    "domains": 61,
     "tranco_protected_matches": 0,
     "examples": [
-      "casino-yep.ch",
-      "casino-yep.site",
-      "yep-casino-denmark.com",
-      "yep-casino-online.org",
-      "yep-casino-pl.top"
+      "ufa-ufabet.agency",
+      "ufa-ufabet.app",
+      "ufa-ufabet.asia",
+      "ufa-ufabet.bargains",
+      "ufa-ufabet.bet"
     ],
-    "suggested_regex": "(^|\\.)[^.]*yep[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*ufa[^.]*\\."
   },
   {
-    "pattern": "restbet",
+    "pattern": "matbet",
     "domains": 60,
     "tranco_protected_matches": 0,
     "examples": [
-      "restbet-ersm2025.com",
-      "restbet.ing",
-      "restbet10.com",
-      "restbet1010.com",
-      "restbet1048.com"
+      "1062matbet.com",
+      "1162matbet.com",
+      "814matbet.xyz",
+      "816matbet.xyz",
+      "990matbet.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*restbet[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*matbet[^.]*\\."
   },
   {
     "pattern": "lotto",
-    "domains": 59,
+    "domains": 60,
     "tranco_protected_matches": 19,
     "examples": [
       "645lotto.net",
@@ -1187,26 +1226,39 @@
     "domains": 59,
     "tranco_protected_matches": 0,
     "examples": [
+      "1win-aus.top",
       "aus-casino-ricky.com",
       "aus-fairgocasino.app",
       "aus-jet4betcasino.com",
-      "aus-kingbillycasino.com",
-      "aus-leon-casino.com"
+      "aus-kingbillycasino.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*aus[^.]*\\."
   },
   {
-    "pattern": "pin",
+    "pattern": "site",
     "domains": 59,
-    "tranco_protected_matches": 1,
+    "tranco_protected_matches": 0,
     "examples": [
-      "aviator-pin-up.casino",
-      "casino-bet-pin-up-br.com",
-      "casino-bet-pin-up-brasil.com",
-      "casino-entrar-pin-up.com",
-      "casino-pin-up-bet-br.com"
+      "1win-best-site1.top",
+      "1win-best-site10.top",
+      "1win-bk-site.top",
+      "1win-bk-site2.top",
+      "1win-bk-site3.top"
     ],
-    "suggested_regex": "(^|\\.)[^.]*pin[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*site[^.]*\\."
+  },
+  {
+    "pattern": "theufabet",
+    "domains": 59,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "theufabet.agency",
+      "theufabet.app",
+      "theufabet.asia",
+      "theufabet.bargains",
+      "theufabet.bet"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*theufabet[^.]*\\."
   },
   {
     "pattern": "bdt",
@@ -1222,81 +1274,29 @@
     "suggested_regex": "(^|\\.)[^.]*bdt[^.]*\\."
   },
   {
-    "pattern": "panda",
+    "pattern": "istanbulcasino",
     "domains": 57,
     "tranco_protected_matches": 0,
     "examples": [
-      "golden-panda-casino.com",
-      "golden-panda-casinoonline.nl",
-      "golden-panda.casino",
-      "panda-casino-btpr.online",
-      "panda-casino-ltjh.online"
+      "istanbulcasino.click",
+      "istanbulcasino.sbs",
+      "istanbulcasino101.com",
+      "istanbulcasino107.com",
+      "istanbulcasino11.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*panda[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*istanbulcasino[^.]*\\."
   },
   {
-    "pattern": "red",
-    "domains": 56,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "1-red-casino.net",
-      "1-red.com",
-      "1red.com",
-      "32red-casino.net",
-      "32red.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*red[^.]*\\."
-  },
-  {
-    "pattern": "dakdgb",
-    "domains": 55,
+    "pattern": "restbet",
+    "domains": 57,
     "tranco_protected_matches": 0,
     "examples": [
-      "7dakdgb26.info",
-      "7dakdgb261.info",
-      "7dakdgb26113.info",
-      "7dakdgb26118.info",
-      "7dakdgb2612.info"
+      "restbet-ersm2025.com",
+      "restbet.ing",
+      "restbet10.com",
+      "restbet1048.com",
+      "restbet1059.com"
     ],
-    "suggested_regex": "(^|\\.)[^.]*dakdgb[^.]*\\."
-  },
-  {
-    "pattern": "deutschland",
-    "domains": 54,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "alawin-deutschland.vip",
-      "bdmbet-deutschland.de",
-      "betifycasino-deutschland.com",
-      "betlabel-deutschland.net",
-      "betrepublic-deutschland.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*deutschland[^.]*\\."
-  },
-  {
-    "pattern": "jun",
-    "domains": 54,
-    "tranco_protected_matches": 2,
-    "examples": [
-      "dangnhap-jun88.com",
-      "jun-68.casino",
-      "jun15.vip",
-      "jun68.poker",
-      "jun88-betclub.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*jun[^.]*\\."
-  },
-  {
-    "pattern": "matbet",
-    "domains": 53,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "1062matbet.com",
-      "1162matbet.com",
-      "814matbet.xyz",
-      "816matbet.xyz",
-      "990matbet.com"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*matbet[^.]*\\."
+    "suggested_regex": "(^|\\.)[^.]*restbet[^.]*\\."
   }
 ]
