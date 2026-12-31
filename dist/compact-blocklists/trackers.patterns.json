@@ -41,7 +41,7 @@
   {
     "pattern": "metrics",
     "domains": 1434,
-    "tranco_protected_matches": 732,
+    "tranco_protected_matches": 731,
     "examples": [
       "aa-metrics.aircard.jp",
       "aa-metrics.airpayment.jp",
@@ -132,7 +132,7 @@
   {
     "pattern": "data",
     "domains": 575,
-    "tranco_protected_matches": 336,
+    "tranco_protected_matches": 339,
     "examples": [
       "analytics-data-collector.js",
       "analytics-data-collector.min.js",
@@ -184,7 +184,7 @@
   {
     "pattern": "utiq",
     "domains": 384,
-    "tranco_protected_matches": 223,
+    "tranco_protected_matches": 222,
     "examples": [
       "utiq-test.utest1.work",
       "utiq-test.utest3.work",
@@ -327,7 +327,7 @@
   {
     "pattern": "test",
     "domains": 198,
-    "tranco_protected_matches": 35,
+    "tranco_protected_matches": 36,
     "examples": [
       "2e718yf5jypb.test.digitalsurge.io",
       "9735476.test.skyscanner.net",
@@ -574,7 +574,7 @@
   {
     "pattern": "log",
     "domains": 120,
-    "tranco_protected_matches": 71,
+    "tranco_protected_matches": 72,
     "examples": [
       "24log.com",
       "24log.de",
@@ -847,7 +847,7 @@
   {
     "pattern": "saa",
     "domains": 87,
-    "tranco_protected_matches": 39,
+    "tranco_protected_matches": 40,
     "examples": [
       "marketing.saa.com",
       "saa-aem.hamamatsu.com",
@@ -1274,19 +1274,6 @@
     "suggested_regex": "(^|\\.)[^.]*dyson[^.]*\\."
   },
   {
-    "pattern": "total",
-    "domains": 56,
-    "tranco_protected_matches": 0,
-    "examples": [
-      "adminspace.carte-gr.total.fr",
-      "af.total-marriage.com",
-      "appinfosoryz.carte-gr.total.fr",
-      "appsecurezomation.carte-gr.total.fr",
-      "art.carte-gr.total.fr"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
-  },
-  {
     "pattern": "carte",
     "domains": 56,
     "tranco_protected_matches": 1,
@@ -1298,5 +1285,18 @@
       "auth.carte-gr.total.fr"
     ],
     "suggested_regex": "(^|\\.)[^.]*carte[^.]*\\."
+  },
+  {
+    "pattern": "total",
+    "domains": 56,
+    "tranco_protected_matches": 0,
+    "examples": [
+      "adminspace.carte-gr.total.fr",
+      "af.total-marriage.com",
+      "appinfosoryz.carte-gr.total.fr",
+      "appsecurezomation.carte-gr.total.fr",
+      "art.carte-gr.total.fr"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*total[^.]*\\."
   }
 ]

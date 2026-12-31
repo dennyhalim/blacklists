@@ -16,6 +16,6 @@
 /ip dns static add regexp="(^|\\.)(mythad\.com|kwaipros\.com|pluto\.tv|ap4r\.com|kslawin\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(adaether\.com|aiv\-delivery\.net|discomax\.com|plex\.tv|indazn\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(peacocktv\.com|oec\-im\-tt\-sg\.tiktokglobalshopv\.com|hbomax\.com|yximgs\.com|mydramawave\.com)$" type=NXDOMAIN comment="streaming"
-/ip dns static add regexp="(^|\\.)(crunchyroll\.com|xhscdn\.com|tiktokcdn\-eu\.com\.ttdns3\.com|xxpkg\.com|snssdk\.com)$" type=NXDOMAIN comment="streaming"
-/ip dns static add regexp="(^|\\.)(kuaishou\.com|douyinvod\.com|rumble\.com|ksapisrv\.com|douyinpic\.com)$" type=NXDOMAIN comment="streaming"
+/ip dns static add regexp="(^|\\.)(crunchyroll\.com|xhscdn\.com|tiktokcdn\-eu\.com\.ttdns3\.com|xxpkg\.com|kuaishou\.com)$" type=NXDOMAIN comment="streaming"
+/ip dns static add regexp="(^|\\.)(snssdk\.com|douyinvod\.com|rumble\.com|ksapisrv\.com|douyinpic\.com)$" type=NXDOMAIN comment="streaming"
 /ip dns static add regexp="(^|\\.)(dssott\.com|ttlivecdn\.com|jtvnw\.net|kwd\.100\.app|tmtreader\.com)$" type=NXDOMAIN comment="streaming"
