@@ -1209,6 +1209,19 @@
     "suggested_regex": "(^|\\.)[^.]*forms[^.]*\\."
   },
   {
+    "pattern": "prod",
+    "domains": 58,
+    "tranco_protected_matches": 29,
+    "examples": [
+      "ablinkclicktest.prod.aws.skyscnr.com",
+      "analysis.prod.joyfru.jiji.com",
+      "analytics-prod-alb-292764149.us-west-2.elb.amazonaws.com",
+      "analytics-prod.js",
+      "analytics-prod.pubgen.org"
+    ],
+    "suggested_regex": "(^|\\.)[^.]*prod[^.]*\\."
+  },
+  {
     "pattern": "omniture",
     "domains": 57,
     "tranco_protected_matches": 48,
@@ -1220,19 +1233,6 @@
       "fpssl-monitor-dal.omniture.com"
     ],
     "suggested_regex": "(^|\\.)[^.]*omniture[^.]*\\."
-  },
-  {
-    "pattern": "prod",
-    "domains": 57,
-    "tranco_protected_matches": 28,
-    "examples": [
-      "ablinkclicktest.prod.aws.skyscnr.com",
-      "analysis.prod.joyfru.jiji.com",
-      "analytics-prod-alb-292764149.us-west-2.elb.amazonaws.com",
-      "analytics-prod.js",
-      "analytics-prod.pubgen.org"
-    ],
-    "suggested_regex": "(^|\\.)[^.]*prod[^.]*\\."
   },
   {
     "pattern": "newsletter",

@@ -1868,7 +1868,7 @@ add list="dhbl-server" address="193.32.66.0/23" timeout=3d comment="bl.dennyhali
 add list="dhbl-server" address="193.32.127.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="193.32.162.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="193.36.224.0/24" timeout=3d comment="bl.dennyhalim.com"
-add list="dhbl-server" address="193.37.32.0/23" timeout=3d comment="bl.dennyhalim.com"
+add list="dhbl-server" address="193.37.32.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="193.42.25.65" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="193.46.0.0/24" timeout=3d comment="bl.dennyhalim.com"
 add list="dhbl-server" address="193.46.255.0/24" timeout=3d comment="bl.dennyhalim.com"
